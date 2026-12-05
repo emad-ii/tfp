@@ -1,0 +1,442 @@
+ℹ [1/307] Replayed Foundation.MU
+info: Foundation/MU.lean:24:0: 'Foundation.mu_of_reflexive' does not depend on any axioms
+info: Foundation/MU.lean:25:0: 'Foundation.no_consistent_denial' does not depend on any axioms
+ℹ [3/307] Replayed Foundation.SingleProposition
+info: Foundation/SingleProposition.lean:96:0: 'Foundation.SingleProposition.identity_mu' does not depend on any axioms
+info: Foundation/SingleProposition.lean:97:0: 'Foundation.SingleProposition.discharge_mu' does not depend on any axioms
+info: Foundation/SingleProposition.lean:98:0: 'Foundation.SingleProposition.bare_mu_adds_no_strength' does not depend on any axioms
+info: Foundation/SingleProposition.lean:99:0: 'Foundation.SingleProposition.and_congr_iff' does not depend on any axioms
+info: Foundation/SingleProposition.lean:100:0: 'Foundation.SingleProposition.report_unchanged' does not depend on any axioms
+info: Foundation/SingleProposition.lean:101:0: 'Foundation.SingleProposition.determined_iff_fibre_constant' does not depend on any axioms
+info: Foundation/SingleProposition.lean:102:0: 'Foundation.SingleProposition.attained_unique_answer' does not depend on any axioms
+info: Foundation/SingleProposition.lean:103:0: 'Foundation.SingleProposition.search' does not depend on any axioms
+info: Foundation/SingleProposition.lean:104:0: 'Foundation.SingleProposition.search_complete' does not depend on any axioms
+ℹ [4/307] Replayed Foundation.MUOperations
+info: Foundation/MUOperations.lean:70:0: 'Foundation.muPropext' does not depend on any axioms
+info: Foundation/MUOperations.lean:71:0: 'Foundation.MUClassical.choice' does not depend on any axioms
+info: Foundation/MUOperations.lean:72:0: 'Foundation.MUClassical.choice_finds_witness' does not depend on any axioms
+info: Foundation/MUOperations.lean:73:0: 'Foundation.MUProp.transport' does not depend on any axioms
+info: Foundation/MUOperations.lean:74:0: 'Foundation.MUQuot.sound' does not depend on any axioms
+info: Foundation/MUOperations.lean:75:0: 'Foundation.MUQuot.unique_answer' does not depend on any axioms
+info: Foundation/MUOperations.lean:76:0: 'Foundation.MUChoice.agree_when_unique' does not depend on any axioms
+info: Foundation/MUOperations.lean:77:0: 'Foundation.MUChoice.order_can_change_witness' does not depend on any axioms
+ℹ [3777/3955] Replayed Foundation.InformationGeometry
+info: Foundation/InformationGeometry.lean:178:0: 'Foundation.Information.relabel_fixed_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:179:0: 'Foundation.Information.countingReflect_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:188:0: 'Foundation.Information.rootLaw_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:189:0: 'Foundation.Information.rootLaw_uniform_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:190:0: 'Foundation.Information.countingReflect_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:191:0: 'Foundation.Information.countingReflect_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:192:0: 'Foundation.Information.symm_kl_tendsto_fish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:193:0: 'Foundation.Information.fish_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:194:0: 'Foundation.Information.fish_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:195:0: 'Foundation.Information.rootLaw_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:196:0: 'Foundation.Information.rootLaw_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:197:0: 'Foundation.Information.rootLaw_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/InformationGeometry.lean:198:0: 'Foundation.Information.rootLaw_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3778/3955] Replayed Foundation.ReferenceGeometry
+info: Foundation/ReferenceGeometry.lean:74:0: 'Foundation.Information.countingReflect_ne_neg_of_unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceGeometry.lean:75:0: 'Foundation.Information.unequal_counting_split_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceGeometry.lean:76:0: 'Foundation.Information.splitAmplitude_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceGeometry.lean:77:0: 'Foundation.Information.splitAmplitude_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceGeometry.lean:78:0: 'Foundation.Information.splitAmplitude_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8938/8984] Replayed Foundation.EpistemologyAudit
+info: Foundation/EpistemologyAudit.lean:69:0: 'Foundation.EpistemologyAudit.complexity_boundary_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/EpistemologyAudit.lean:70:0: 'Foundation.EpistemologyAudit.no_finite_tilt_at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/EpistemologyAudit.lean:71:0: 'Foundation.EpistemologyAudit.individually_not_jointly_preservable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/EpistemologyAudit.lean:72:0: 'Foundation.EpistemologyAudit.no_positive_candidate_on_zero_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/EpistemologyAudit.lean:73:0: 'Foundation.EpistemologyAudit.optional_signal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/EpistemologyAudit.lean:74:0: 'Foundation.EpistemologyAudit.channel_comp_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8939/8984] Replayed Foundation.Determination
+info: Foundation/Determination.lean:55:0: 'LawOfPhysics.Method.invariant_iff_unique_factor' depends on axioms: [Quot.sound]
+info: Foundation/Determination.lean:56:0: 'LawOfPhysics.Method.answer_unique_at_used_ground' does not depend on any axioms
+info: Foundation/Determination.lean:57:0: 'LawOfPhysics.Method.no_single_answer_of_fork' does not depend on any axioms
+info: Foundation/Determination.lean:58:0: 'LawOfPhysics.Method.answer_comp' does not depend on any axioms
+info: Foundation/Determination.lean:59:0: 'LawOfPhysics.Method.downstream_unique_at_used_ground' does not depend on any axioms
+info: Foundation/Determination.lean:73:0: 'factorization_not_transport' depends on axioms: [propext]
+ℹ [8940/8984] Replayed Foundation.ConditionalCost
+info: Foundation/ConditionalCost.lean:68:0: 'Foundation.ConditionalCost.conditional_constraint_moves_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8941/8984] Replayed Foundation.BranchCostTilt
+info: Foundation/BranchCostTilt.lean:103:0: 'Foundation.BranchCostTilt.marginal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/BranchCostTilt.lean:104:0: 'Foundation.BranchCostTilt.marginal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/BranchCostTilt.lean:105:0: 'Foundation.BranchCostTilt.joint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/BranchCostTilt.lean:106:0: 'Foundation.BranchCostTilt.joint_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8942/8984] Replayed Foundation.FinitePinsker
+info: Foundation/FinitePinsker.lean:161:0: 'Foundation.FinitePinsker.finite_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/FinitePinsker.lean:162:0: 'Foundation.FinitePinsker.binary_pinsker_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8943/8984] Replayed Foundation.ChannelBayes
+info: Foundation/ChannelBayes.lean:48:0: 'Foundation.ChannelBayes.finite_channel_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelBayes.lean:49:0: 'Foundation.ChannelBayes.null_signal_not_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelBayes.lean:50:0: 'Foundation.ChannelBayes.unanchored_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8946/8984] Replayed Foundation.PosteriorSampling
+info: Foundation/PosteriorSampling.lean:22:0: 'Foundation.PosteriorSampling.bounded_strong_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8948/8984] Replayed Foundation.MURootAudit
+info: Foundation/MURootAudit.lean:143:0: 'Foundation.MURootAudit.coarsest_faithful_repair' does not depend on any axioms
+info: Foundation/MURootAudit.lean:144:0: 'Foundation.MURootAudit.sound_choice_not_a_determination' does not depend on any axioms
+info: Foundation/MURootAudit.lean:145:0: 'Foundation.MURootAudit.exchanged_pair_with_fixed_third' does not depend on any axioms
+info: Foundation/MURootAudit.lean:146:0: 'Foundation.MURootAudit.full_answer_iff' depends on axioms: [propext, Quot.sound]
+info: Foundation/MURootAudit.lean:147:0: 'Foundation.MURootAudit.point_iff' depends on axioms: [propext, Quot.sound]
+info: Foundation/MURootAudit.lean:148:0: 'Foundation.MURootAudit.refine_readout' depends on axioms: [propext, Quot.sound]
+info: Foundation/MURootAudit.lean:149:0: 'Foundation.MURootAudit.through_readout' depends on axioms: [propext, Quot.sound]
+info: Foundation/MURootAudit.lean:150:0: 'Foundation.MURootAudit.refine_mono' does not depend on any axioms
+info: Foundation/MURootAudit.lean:151:0: 'Foundation.MURootAudit.warrants_of_refine' does not depend on any axioms
+info: Foundation/MURootAudit.lean:152:0: 'Foundation.MURootAudit.two_survivors_no_point' does not depend on any axioms
+info: Foundation/MURootAudit.lean:153:0: 'Foundation.MURootAudit.same_MU_witness_no_point' does not depend on any axioms
+info: Foundation/MURootAudit.lean:154:0: 'Foundation.MURootAudit.invariant_but_unsupported' does not depend on any axioms
+ℹ [8951/8984] Replayed Foundation.EmpiricalFrequencies
+info: Foundation/EmpiricalFrequencies.lean:49:0: 'Foundation.EmpiricalFrequencies.frequencies_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8952/8984] Replayed Foundation.ProbabilityExtensions
+info: Foundation/ProbabilityExtensions.lean:534:0: 'Foundation.ProbabilityExtensions.renyiMoment_hierarchical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:535:0: 'Foundation.ProbabilityExtensions.renyiMoment_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:536:0: 'Foundation.ProbabilityExtensions.renyi2_nonneg_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:537:0: 'Foundation.ProbabilityExtensions.prior_point_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:538:0: 'Foundation.ProbabilityExtensions.ProductReadout.prob_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:539:0: 'Foundation.ProbabilityExtensions.ProductReadout.prob_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:540:0: 'Foundation.ProbabilityExtensions.ProductReadout.prob_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:541:0: 'Foundation.ProbabilityExtensions.ProductReadout.null_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:542:0: 'Foundation.ProbabilityExtensions.monotone_faithful_inputs_can_coalesce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:543:0: 'Foundation.ProbabilityExtensions.renyiMoment_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:544:0: 'Foundation.ProbabilityExtensions.renyiMoment_weighted_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:545:0: 'Foundation.ProbabilityExtensions.renyi_not_weighted_accounting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:546:0: 'Foundation.ProbabilityExtensions.completion_iff_no_cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:547:0: 'Foundation.ProbabilityExtensions.no_attainment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:548:0: 'Foundation.ProbabilityExtensions.prior_report_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:550:0: 'Foundation.ProbabilityExtensions.PartialJoin.graph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:551:0: 'Foundation.ProbabilityExtensions.PartialJoin.domain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:552:0: 'Foundation.ProbabilityExtensions.PartialJoin.calibration_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProbabilityExtensions.lean:553:0: 'Foundation.ProbabilityExtensions.PartialJoin.additive_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8953/8984] Replayed Foundation.BooleanCascade
+info: Foundation/BooleanCascade.lean:285:0: 'Foundation.BooleanCascade.realised_operation_iff' depends on axioms: [Classical.choice, Quot.sound]
+info: Foundation/BooleanCascade.lean:286:0: 'Foundation.BooleanCascade.marginally_dense_pairs_do_not_determine_continuous_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/BooleanCascade.lean:287:0: 'Foundation.BooleanCascade.mapJoin_distributive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/BooleanCascade.lean:288:0: 'Foundation.BooleanCascade.Readout.distributivity_at_realised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/BooleanCascade.lean:289:0: 'Foundation.BooleanCascade.Readout.distributivity_of_joint_realisation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/BooleanCascade.lean:290:0: 'Foundation.BooleanCascade.Operational.conditional_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8954/8984] Replayed Foundation.OperationalLifting
+info: Foundation/OperationalLifting.lean:332:0: 'Foundation.OperationalLifting.Raw.continuous_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:333:0: 'Foundation.OperationalLifting.Raw.read_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:334:0: 'Foundation.OperationalLifting.Raw.event_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:335:0: 'Foundation.OperationalLifting.Raw.null_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:336:0: 'Foundation.OperationalLifting.Raw.assoc_at_realised' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:337:0: 'Foundation.OperationalLifting.Raw.assoc_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:338:0: 'Foundation.OperationalLifting.Raw.endpoints_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:339:0: 'Foundation.OperationalLifting.Raw.distribute_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:340:0: 'Foundation.OperationalLifting.Raw.product_on_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:341:0: 'Foundation.OperationalLifting.Raw.strict_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:342:0: 'Foundation.OperationalLifting.Raw.dense_letters_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:343:0: 'Foundation.OperationalLifting.Raw.right_unit_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:344:0: 'Foundation.OperationalLifting.Raw.operational_from_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/OperationalLifting.lean:345:0: 'Foundation.OperationalLifting.Raw.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8955/8984] Replayed Foundation.AccountingDeletion
+info: Foundation/AccountingDeletion.lean:110:0: 'Foundation.AccountingDeletion.offsetWithoutSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/AccountingDeletion.lean:111:0: 'Foundation.AccountingDeletion.zeroWithoutPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/AccountingDeletion.lean:112:0: 'Foundation.AccountingDeletion.removing_self_allows_nonzero_baseline' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/AccountingDeletion.lean:113:0: 'Foundation.AccountingDeletion.removing_positivity_allows_zero_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8958/8984] Replayed Foundation.EpistemologyAgreement
+info: Foundation/EpistemologyAgreement.lean:41:0: 'Foundation.EpistemologyAgreement.common_region_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/EpistemologyAgreement.lean:42:0: 'Foundation.EpistemologyAgreement.finite_common_region_agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8959/8984] Replayed Foundation.ExactUnderdetermination
+info: Foundation/ExactUnderdetermination.lean:86:0: 'Foundation.ExactUnderdetermination.confirmation_changes_with_hypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ExactUnderdetermination.lean:87:0: 'Foundation.ExactUnderdetermination.finite_record_two_continuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ExactUnderdetermination.lean:88:0: 'Foundation.ExactUnderdetermination.historyWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ExactUnderdetermination.lean:89:0: 'Foundation.ExactUnderdetermination.adaptive_odds_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ExactUnderdetermination.lean:90:0: 'Foundation.ExactUnderdetermination.confirmation_iff_likelihood_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8960/8984] Replayed Foundation.PosteriorExponentialBound
+info: Foundation/PosteriorExponentialBound.lean:44:0: 'Foundation.PosteriorExponentialBound.ratio_le_of_exponential_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorExponentialBound.lean:45:0: 'Foundation.PosteriorExponentialBound.posterior_ratio_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8961/8984] Replayed Foundation.PosteriorFiniteLikelihood
+info: Foundation/PosteriorFiniteLikelihood.lean:32:0: 'Foundation.PosteriorFiniteLikelihood.weighted_log_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorFiniteLikelihood.lean:33:0: 'Foundation.PosteriorFiniteLikelihood.likelihood_zero_of_observed_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8962/8984] Replayed Foundation.PosteriorKLSupport
+info: Foundation/PosteriorKLSupport.lean:80:0: 'Foundation.PosteriorKLSupport.uniform_KL_ball_log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorKLSupport.lean:81:0: 'Foundation.PosteriorKLSupport.KL_ball_coordinate_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8963/8984] Replayed Foundation.PosteriorLikelihoodIdentity
+info: Foundation/PosteriorLikelihoodIdentity.lean:42:0: 'Foundation.PosteriorLikelihoodIdentity.frequency_grouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorLikelihoodIdentity.lean:43:0: 'Foundation.PosteriorLikelihoodIdentity.normalized_log_likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8964/8984] Replayed Foundation.PosteriorObservedSupport
+info: Foundation/PosteriorObservedSupport.lean:51:0: 'Foundation.PosteriorObservedSupport.observations_in_support_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorObservedSupport.lean:52:0: 'Foundation.PosteriorObservedSupport.normalized_log_likelihood_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8965/8984] Replayed Foundation.PosteriorLikelihoodGap
+info: Foundation/PosteriorLikelihoodGap.lean:64:0: 'Foundation.PosteriorLikelihoodGap.finiteKL_empirical_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorLikelihoodGap.lean:65:0: 'Foundation.PosteriorLikelihoodGap.sum_log_ratio_eq_KL_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorLikelihoodGap.lean:66:0: 'Foundation.PosteriorLikelihoodGap.sum_log_ratio_le_of_KL_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8966/8984] Replayed Foundation.PosteriorPinskerGap
+info: Foundation/PosteriorPinskerGap.lean:90:0: 'Foundation.PosteriorPinskerGap.empirical_is_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorPinskerGap.lean:91:0: 'Foundation.PosteriorPinskerGap.grouped_log_on_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorPinskerGap.lean:92:0: 'Foundation.PosteriorPinskerGap.physical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorPinskerGap.lean:93:0: 'Foundation.PosteriorPinskerGap.uniform_supported_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8967/8984] Replayed Foundation.PosteriorActualNumerator
+info: Foundation/PosteriorActualNumerator.lean:88:0: 'Foundation.PosteriorActualNumerator.frequency_pos_iff_observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorActualNumerator.lean:89:0: 'Foundation.PosteriorActualNumerator.uniform_actual_numerator_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8968/8984] Replayed Foundation.PosteriorDenominator
+info: Foundation/PosteriorDenominator.lean:73:0: 'Foundation.PosteriorDenominator.uniform_actual_lower_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8969/8984] Replayed Foundation.PosteriorPriorIntegration
+info: Foundation/PosteriorPriorIntegration.lean:109:0: 'Foundation.PosteriorPriorIntegration.actual_finite_posterior_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorPriorIntegration.lean:110:0: 'Foundation.PosteriorPriorIntegration.bounded_support_integrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorPriorIntegration.lean:111:0: 'Foundation.PosteriorPriorIntegration.integrated_ratio_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8970/8984] Replayed Foundation.PosteriorConclusion
+info: Foundation/PosteriorConclusion.lean:186:0: 'Foundation.PosteriorConclusion.concentration_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorConclusion.lean:187:0: 'Foundation.PosteriorConclusion.isolated_true_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PosteriorConclusion.lean:188:0: 'Foundation.PosteriorConclusion.finite_identifiable_posterior_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/PosteriorConclusion.lean:190:0: 'Foundation.PosteriorConclusion.exponential_posterior_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8971/8984] Replayed Foundation.MethodExtensions
+info: Foundation/MethodExtensions.lean:389:0: 'Foundation.MethodExtensions.complete_reports_from_presentations' depends on axioms: [propext, Quot.sound]
+info: Foundation/MethodExtensions.lean:390:0: 'Foundation.MethodExtensions.three_readings_descend_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:391:0: 'Foundation.MethodExtensions.CarrollFormula.goal_requires_rule' depends on axioms: [propext, Quot.sound]
+info: Foundation/MethodExtensions.lean:392:0: 'Foundation.MethodExtensions.higher_answer_not_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:393:0: 'Foundation.MethodExtensions.posterior_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:394:0: 'Foundation.MethodExtensions.presentation_naturality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:395:0: 'Foundation.MethodExtensions.full_groupoid_report_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:396:0: 'Foundation.MethodExtensions.episode_iff' depends on axioms: [propext]
+info: Foundation/MethodExtensions.lean:397:0: 'Foundation.MethodExtensions.IdentityCertificate.mu' does not depend on any axioms
+info: Foundation/MethodExtensions.lean:398:0: 'Foundation.MethodExtensions.judgement_witnesses_mu' does not depend on any axioms
+info: Foundation/MethodExtensions.lean:399:0: 'Foundation.MethodExtensions.naturalPointsEquivFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:400:0: 'Foundation.MethodExtensions.moved_point_excluded' depends on axioms: [propext, Quot.sound]
+info: Foundation/MethodExtensions.lean:401:0: 'Foundation.MethodExtensions.impossibility_iff_empty_complete' depends on axioms: [propext, Quot.sound]
+info: Foundation/MethodExtensions.lean:402:0: 'Foundation.MethodExtensions.derivable_outside_premises' does not depend on any axioms
+info: Foundation/MethodExtensions.lean:403:0: 'Foundation.MethodExtensions.higher_answer' depends on axioms: [propext, Quot.sound]
+info: Foundation/MethodExtensions.lean:404:0: 'Foundation.MethodExtensions.signal_realizes_every_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:405:0: 'Foundation.MethodExtensions.empirical_quotient_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:406:0: 'Foundation.MethodExtensions.empirical_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:407:0: 'Foundation.MethodExtensions.learnable_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/MethodExtensions.lean:408:0: 'Foundation.MethodExtensions.quotient_does_not_imply_learnable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/MethodExtensions.lean:409:0: 'Foundation.MethodExtensions.iterated_update_preserves_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8972/8984] Replayed Foundation.DecisionExtensions
+info: Foundation/DecisionExtensions.lean:452:0: 'Foundation.DecisionExtensions.plural_report' depends on axioms: [propext, Quot.sound]
+info: Foundation/DecisionExtensions.lean:453:0: 'Foundation.DecisionExtensions.selected_report' depends on axioms: [propext, Quot.sound]
+info: Foundation/DecisionExtensions.lean:454:0: 'Foundation.DecisionExtensions.report_ext' depends on axioms: [propext, Quot.sound]
+info: Foundation/DecisionExtensions.lean:455:0: 'Foundation.DecisionExtensions.resolute_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:456:0: 'Foundation.DecisionExtensions.resolute_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:457:0: 'Foundation.DecisionExtensions.resolute_finite_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:458:0: 'Foundation.DecisionExtensions.resolute_reference_can_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:459:0: 'Foundation.DecisionExtensions.choice_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:460:0: 'Foundation.DecisionExtensions.choice_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:461:0: 'Foundation.DecisionExtensions.choice_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:462:0: 'Foundation.DecisionExtensions.choice_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:463:0: 'Foundation.DecisionExtensions.restricted_choice_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:464:0: 'Foundation.DecisionExtensions.choice_change_of_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:465:0: 'Foundation.DecisionExtensions.dominates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:466:0: 'Foundation.DecisionExtensions.undominated_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:467:0: 'Foundation.DecisionExtensions.unique_undominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:468:0: 'Foundation.DecisionExtensions.warm_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:469:0: 'Foundation.DecisionExtensions.support_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:470:0: 'Foundation.DecisionExtensions.cold_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:471:0: 'Foundation.DecisionExtensions.score_density_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:472:0: 'Foundation.DecisionExtensions.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:473:0: 'Foundation.DecisionExtensions.same_belief_different_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:474:0: 'Foundation.DecisionExtensions.constitutive_criteria' depends on axioms: [propext, Quot.sound]
+info: Foundation/DecisionExtensions.lean:475:0: 'Foundation.DecisionExtensions.signal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/DecisionExtensions.lean:476:0: 'Foundation.DecisionExtensions.inquiry_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8973/8984] Replayed Foundation.ConstraintAndReference
+info: Foundation/ConstraintAndReference.lean:103:0: 'Foundation.ConstraintAndReference.feasible_closed_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ConstraintAndReference.lean:104:0: 'Foundation.ConstraintAndReference.no_translation_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ConstraintAndReference.lean:105:0: 'Foundation.ConstraintAndReference.no_scale_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ConstraintAndReference.lean:106:0: 'Foundation.ConstraintAndReference.scale_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ConstraintAndReference.lean:107:0: 'Foundation.ConstraintAndReference.scale_reference_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8974/8984] Replayed Foundation.ChannelExtensions
+info: Foundation/ChannelExtensions.lean:519:0: 'Foundation.ChannelExtensions.learned_predictive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:520:0: 'Foundation.ChannelExtensions.learned_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:521:0: 'Foundation.ChannelExtensions.calibration_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:522:0: 'Foundation.ChannelExtensions.swap_truth_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:523:0: 'Foundation.ChannelExtensions.channel_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:524:0: 'Foundation.ChannelExtensions.independent_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:525:0: 'Foundation.ChannelExtensions.report_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:526:0: 'Foundation.ChannelExtensions.consequence_transmission' does not depend on any axioms
+info: Foundation/ChannelExtensions.lean:527:0: 'Foundation.ChannelExtensions.expanded_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:528:0: 'Foundation.ChannelExtensions.route_domain_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:529:0: 'Foundation.ChannelExtensions.three_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:530:0: 'Foundation.ChannelExtensions.reference_class_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:531:0: 'Foundation.ChannelExtensions.lottery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:532:0: 'Foundation.ChannelExtensions.dutch_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:533:0: 'Foundation.ChannelExtensions.dutch_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:534:0: 'Foundation.ChannelExtensions.dutch_improper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:535:0: 'Foundation.ChannelExtensions.eventConditional_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:536:0: 'Foundation.ChannelExtensions.calibrated_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:537:0: 'Foundation.ChannelExtensions.calibrated_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:538:0: 'Foundation.ChannelExtensions.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:539:0: 'Foundation.ChannelExtensions.reflection_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:540:0: 'Foundation.ChannelExtensions.mu_survives_refinement' does not depend on any axioms
+info: Foundation/ChannelExtensions.lean:541:0: 'Foundation.ChannelExtensions.posterior_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:542:0: 'Foundation.ChannelExtensions.event_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:543:0: 'Foundation.ChannelExtensions.old_evidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:544:0: 'Foundation.ChannelExtensions.strict_selection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:545:0: 'Foundation.ChannelExtensions.reversal_of_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:546:0: 'Foundation.ChannelExtensions.measurable_common_knowledge_agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ChannelExtensions.lean:547:0: 'Foundation.ChannelExtensions.gaussian_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:548:0: 'Foundation.ChannelExtensions.two_gaussian_orientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ChannelExtensions.lean:549:0: 'MeasureTheory.martingale_condExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8975/8984] Replayed Foundation.IntervalReference
+info: Foundation/IntervalReference.lean:95:0: 'Foundation.IntervalReference.unique_affine_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/IntervalReference.lean:96:0: 'Foundation.IntervalReference.interval_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8976/8984] Replayed Foundation.ProjectionExtensions
+info: Foundation/ProjectionExtensions.lean:936:0: 'Foundation.ProjectionExtensions.interior_tilt_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:937:0: 'Foundation.ProjectionExtensions.complexity_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:938:0: 'Foundation.ProjectionExtensions.complexity_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:939:0: 'Foundation.ProjectionExtensions.complexity_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:940:0: 'Foundation.ProjectionExtensions.no_finite_gibbs_at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:941:0: 'Foundation.ProjectionExtensions.gibbs_mean_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:942:0: 'Foundation.ProjectionExtensions.gibbs_mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:943:0: 'Foundation.ProjectionExtensions.complexity_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:944:0: 'Foundation.ProjectionExtensions.all_attainments' depends on axioms: [propext, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:945:0: 'Foundation.ProjectionExtensions.finite_retention_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProjectionExtensions.lean:946:0: 'Foundation.ProjectionExtensions.accounting_retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:947:0: 'Foundation.ProjectionExtensions.all_infinite_is_not_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:948:0: 'Foundation.ProjectionExtensions.relabel_retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:949:0: 'Foundation.ProjectionExtensions.product_cost_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:950:0: 'Foundation.ProjectionExtensions.factorwise_full_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:951:0: 'Foundation.ProjectionExtensions.joint_optimizers_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:952:0: 'Foundation.ProjectionExtensions.free_branch_keeps_prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:953:0: 'Foundation.ProjectionExtensions.marginal_preserved_iff_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProjectionExtensions.lean:954:0: 'Foundation.ProjectionExtensions.joint_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:955:0: 'Foundation.ProjectionExtensions.simultaneous_moment_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/ProjectionExtensions.lean:956:0: 'Foundation.ProjectionExtensions.supported_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:957:0: 'Foundation.ProjectionExtensions.one_pass_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ProjectionExtensions.lean:958:0: 'Foundation.ProjectionExtensions.commuting_one_pass_on_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8977/8984] Replayed Foundation.GeneralProjection
+info: Foundation/GeneralProjection.lean:342:0: 'Foundation.GeneralProjection.bounded_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/GeneralProjection.lean:343:0: 'Foundation.GeneralProjection.bounded_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/GeneralProjection.lean:344:0: 'Foundation.GeneralProjection.log_density_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/GeneralProjection.lean:345:0: 'Foundation.GeneralProjection.exponential_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/GeneralProjection.lean:346:0: 'Foundation.GeneralProjection.exponential_family_of_kl_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8978/8984] Replayed Foundation.PriorReference
+info: Foundation/PriorReference.lean:119:0: 'Foundation.PriorReference.scale_finite_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:120:0: 'Foundation.PriorReference.scale_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:121:0: 'Foundation.PriorReference.relabel_finite_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:122:0: 'Foundation.PriorReference.relabel_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:123:0: 'Foundation.PriorReference.relabel_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:124:0: 'Foundation.PriorReference.best_iff_no_cheaper' depends on axioms: [propext, Quot.sound]
+info: Foundation/PriorReference.lean:125:0: 'Foundation.PriorReference.best_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:126:0: 'Foundation.PriorReference.scale_completions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/PriorReference.lean:127:0: 'Foundation.PriorReference.scale_report' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8979/8984] Replayed Foundation.QuantitativeCascade
+info: Foundation/QuantitativeCascade.lean:239:0: 'Foundation.QuantitativeCascade.atoms_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:240:0: 'Foundation.QuantitativeCascade.event_from_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:241:0: 'Foundation.QuantitativeCascade.atoms_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:242:0: 'Foundation.QuantitativeCascade.finite_opt_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:243:0: 'Foundation.QuantitativeCascade.counting_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:244:0: 'Foundation.QuantitativeCascade.retention_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:245:0: 'Foundation.QuantitativeCascade.paths_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/QuantitativeCascade.lean:246:0: 'Foundation.QuantitativeCascade.quantitative_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8980/8984] Replayed Foundation.CompletionCertificate
+info: Foundation/CompletionCertificate.lean:406:0: 'Foundation.CompletionCertificate.finiteKL_complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:407:0: 'Foundation.CompletionCertificate.finiteKL_reference_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:408:0: 'Foundation.CompletionCertificate.Problem.unique_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:409:0: 'Foundation.CompletionCertificate.fromExtended_infinite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:410:0: 'Foundation.CompletionCertificate.Problem.point_iff' depends on axioms: [propext]
+info: Foundation/CompletionCertificate.lean:411:0: 'Foundation.CompletionCertificate.Problem.nonfinite_iff' depends on axioms: [propext, Quot.sound]
+info: Foundation/CompletionCertificate.lean:412:0: 'Foundation.CompletionCertificate.Problem.unattained_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:413:0: 'Foundation.CompletionCertificate.Problem.report_exhausts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:414:0: 'Foundation.CompletionCertificate.Problem.no_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:415:0: 'Foundation.CompletionCertificate.Problem.strictCut_empty_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Foundation/CompletionCertificate.lean:416:0: 'Foundation.CompletionCertificate.Problem.cut_records_sInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:417:0: 'Foundation.CompletionCertificate.Problem.report_regrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/CompletionCertificate.lean:418:0: 'Foundation.CompletionCertificate.constant_shift_minima_and_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8981/8984] Replayed Foundation.StrictProjection
+info: Foundation/StrictProjection.lean:204:0: 'Foundation.StrictProjection.strict_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/StrictProjection.lean:205:0: 'Foundation.StrictProjection.unique_attained_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/StrictProjection.lean:206:0: 'Foundation.StrictProjection.unique_attained_kl_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8982/8984] Replayed Foundation.ReferenceFamilies
+info: Foundation/ReferenceFamilies.lean:380:0: 'Foundation.ReferenceFamilies.compact_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:381:0: 'Foundation.ReferenceFamilies.fisher_density_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:382:0: 'Foundation.ReferenceFamilies.fisher_volume_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:383:0: 'Foundation.ReferenceFamilies.volume_glues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:384:0: 'Foundation.ReferenceFamilies.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:385:0: 'Foundation.ReferenceFamilies.reference_answer_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:386:0: 'Foundation.ReferenceFamilies.relabel_reference_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:387:0: 'Foundation.ReferenceFamilies.invariant_redescription' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:388:0: 'Foundation.ReferenceFamilies.posterior_mono_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:389:0: 'Foundation.ReferenceFamilies.metric_le_two_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:390:0: 'Foundation.ReferenceFamilies.every_neighbourhood_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:391:0: 'Foundation.ReferenceFamilies.posterior_prior_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:392:0: 'Foundation.ReferenceFamilies.inference_norms' depends on axioms: [propext, Quot.sound]
+info: Foundation/ReferenceFamilies.lean:393:0: 'Foundation.ReferenceFamilies.full_inference_norms' depends on axioms: [propext, Quot.sound]
+✔ [8983/8984] Built Foundation (5.5s)
+Build completed successfully (8984 jobs).

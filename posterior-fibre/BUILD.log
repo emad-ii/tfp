@@ -1,0 +1,13 @@
+'Foundation.PosteriorFibre.measurableSet_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.isolated_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.fibre_subset_klBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.supports_klBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.within_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.exact_event_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.finite_image_posterior_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.finite_image_exponential_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.PosteriorFibre.duplicate_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 7.18
+user 2.59
+sys 3.06
