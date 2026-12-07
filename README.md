@@ -26,3 +26,7 @@ The posterior companion brings together §§17.2 and 21.6 of the working revisio
 Run `python3 verify.py` from this directory. It checks both manifests, the agreement of all shared Lean sources and dependency pins, the exact worked example, and the numbered claim map. Install Poppler's `pdftotext` for the rendered-PDF check. This quick route verifies provenance and indexing; it does not run Lean.
 
 To replay the kernel, follow the commands in the [manuscript build guide](manuscript/README.md) and [companion build guide](posterior-fibre/README.md). The manuscript's [recorded axiom audit](manuscript/verification/final-working-axioms.log) covers 1,154 project theorems; the [companion receipt](posterior-fibre/BUILD.log) covers its ten declarations. These are separate from the paper's count.
+
+## Lean assumptions and checked scope
+
+The [manuscript audit](manuscript/verification/final-working-axioms.log) and [posterior companion receipt](posterior-fibre/BUILD.log) list only standard Lean axioms (`propext`, `Classical.choice`, and `Quot.sound`, or a subset), with no custom axioms or unfinished-proof placeholders in the audited dependencies. Ordinary definitions name or package the mathematical objects; their checked bodies are not extra axioms. The theorem signatures state the mathematical hypotheses. The paper's numbered results, audited Lean declarations, and the posterior companion are counted separately.
