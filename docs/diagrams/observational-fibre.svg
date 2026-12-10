@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title desc">
+<title id="title">The same evidence can support two mechanisms</title>
+<desc id="desc">A with prior three eighths and B with prior one eighth predict the same fair coin. C with prior one half predicts heads with probability three quarters. Fair independent flips can exclude C in the limit, while A to B posterior odds remain three to one.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="m2 2 5 3-5 3" fill="none" stroke="#9f672a" stroke-width="1.4" stroke-linecap="round"/></marker></defs>
+<rect width="960" height="370" rx="26" fill="#faf6ec"/><rect x="12" y="12" width="936" height="346" rx="19" fill="none" stroke="#d7c6a8"/>
+<g font-family="Arial,sans-serif" fill="#15263a">
+<text x="46" y="47" fill="#8b541e" font-size="14" font-weight="700" letter-spacing="3">WORKED EXAMPLE · AN OBSERVATIONAL FIBRE</text>
+<text x="46" y="85" font-family="Georgia,serif" font-size="31">One prediction. Two possible mechanisms.</text>
+<path d="M46 106h870" stroke="#d7c6a8"/>
+<text x="46" y="137" fill="#8b541e" font-size="13" font-weight="700" letter-spacing="2">HYPOTHESIS &amp; PRIOR</text>
+<text x="362" y="137" fill="#8b541e" font-size="13" font-weight="700" letter-spacing="2">OBSERVATION LAW</text>
+<text x="665" y="137" fill="#8b541e" font-size="13" font-weight="700" letter-spacing="2">AFTER EVIDENCE</text>
+<g fill="#fffdf7" stroke="#d7c6a8"><rect x="46" y="154" width="214" height="49" rx="8"/><rect x="46" y="213" width="214" height="49" rx="8"/><rect x="46" y="272" width="214" height="49" rx="8"/><rect x="362" y="272" width="216" height="49" rx="8"/></g>
+<rect x="362" y="154" width="216" height="108" rx="8" fill="#f3e8d5"/><rect x="665" y="154" width="249" height="108" rx="8" fill="#15263a"/>
+<g stroke="#9f672a" stroke-width="2.1" fill="none" marker-end="url(#arrow)"><path d="M270 178h36l43 22"/><path d="M270 238h36l43-22"/><path d="M270 297h79"/><path d="M588 208h65"/><path d="M588 297h65"/></g>
+<g font-size="18"><text x="64" y="185"><tspan font-weight="700">A</tspan><tspan x="157">prior ⅜</tspan></text><text x="64" y="244"><tspan font-weight="700">B</tspan><tspan x="157">prior ⅛</tspan></text><text x="64" y="303"><tspan font-weight="700">C</tspan><tspan x="157">prior ½</tspan></text><text x="384" y="199" font-family="Georgia,serif" font-size="25">Fair coin</text><text x="384" y="228" fill="#394958" font-size="16">Heads with probability ½</text><text x="384" y="303" fill="#394958" font-size="16">Heads with probability ¾</text></g>
+<text x="685" y="196" fill="#fff6e8" font-family="Georgia,serif" font-size="26">A : B stays 3 : 1</text><text x="685" y="230" fill="#e4d5bd" font-size="16">After any finite flip sequence.</text><text x="665" y="303" fill="#394958" font-size="17">C fades under fair sampling.</text>
+<text x="46" y="344" fill="#4b5965" font-size="14">Repeated independent fair flips can identify the law without ever distinguishing A from B.</text>
+</g></svg>

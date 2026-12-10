@@ -1,0 +1,8 @@
+name = "tfp"
+compatibility_date = "2026-04-27"
+pages_build_output_dir = "out"
+
+[[d1_databases]]
+binding = "TFP_WAITLIST_DB"
+database_name = "tfp-waitlist"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

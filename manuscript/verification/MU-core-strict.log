@@ -1,0 +1,17 @@
+'Foundation.SingleProposition.identity_mu' does not depend on any axioms
+'Foundation.SingleProposition.discharge_mu' does not depend on any axioms
+'Foundation.SingleProposition.bare_mu_adds_no_strength' does not depend on any axioms
+'Foundation.SingleProposition.and_congr_iff' does not depend on any axioms
+'Foundation.SingleProposition.report_unchanged' does not depend on any axioms
+'Foundation.SingleProposition.determined_iff_fibre_constant' does not depend on any axioms
+'Foundation.SingleProposition.attained_unique_answer' does not depend on any axioms
+'Foundation.SingleProposition.search' does not depend on any axioms
+'Foundation.SingleProposition.search_complete' does not depend on any axioms
+'Foundation.muPropext' does not depend on any axioms
+'Foundation.MUClassical.choice' does not depend on any axioms
+'Foundation.MUClassical.choice_finds_witness' does not depend on any axioms
+'Foundation.MUProp.transport' does not depend on any axioms
+'Foundation.MUQuot.sound' does not depend on any axioms
+'Foundation.MUQuot.unique_answer' does not depend on any axioms
+'Foundation.MUChoice.agree_when_unique' does not depend on any axioms
+'Foundation.MUChoice.order_can_change_witness' does not depend on any axioms
