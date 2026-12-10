@@ -1,0 +1,29 @@
+{
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "paper_sha256": "37123da3f90ee105dc79886c15de93977a1b60e3dc20641e31656aaaaaf9af96",
+  "sources": {
+    "Edition.IntegerAMGM": "76ce607cad41354cd7f5459b74e64c506f3d3792926abb0dd88d6e310a04a2d9",
+    "Edition.LogBracket": "74e7ecae9ff36a57ea2e18eb0972f0b7b00cc829c54cda006f38289601c2d5e8",
+    "Edition.LogOrder": "380c3a57e4a742b5ea05acdd2c1828e696611dfa52a496ba50189cf958999f4f",
+    "Edition.LogReal": "7f0a3c9218089b79205d7ab1ca0e2a839b84bc2e51e14c4f0ac6e0ae63908541",
+    "Edition.LogSeparation": "d811a6e901785e863ac4e9f16ce0003c5f19b56221c5d6c242f92d49371a4336",
+    "Edition.NatArithmetic": "5e9db8eff928b60d6d0371a73c69c4b93225680a35b2d19809cf570b805d7696",
+    "Edition.Optimization": "5538a9cff878314af4f299b69a2223fb17e049fdcc0bba787c3d0c8493d4ed47",
+    "Edition.PointScore": "e686964bd078f0bb8f547f165e5fb871faa402f72435eee1ce2b5914020a30f8",
+    "Edition.RationalChain": "94dd24a921b19b993a0399ab1e8c265617632334a1954926784658818f594d62",
+    "Edition.RationalGibbs": "53d99a1db99f4e15b6e036a3cabf699402ee0cd7bf729cec4bb20ae307b8e00b",
+    "Edition.RationalKL": "feafc94ae26d9f14cbfc218234224e22f507118b1bf0e90e55945d845684cb18",
+    "NativeThermodynamics": "bf8a8bc40da4629cbd997787662b1842870583e8b952551ee0791edb9e93ccd5"
+  },
+  "auditor_sha256": "6880a045ea9bac7366a9abde75b176c633afc8b0c21b127e982a6d896dfd0947",
+  "combined_declarations": 623,
+  "capstone_declarations": 610,
+  "axioms": 0,
+  "quotient_primitive": false,
+  "kernel_image_reload": "passed",
+  "negative_controls": [
+    "control propext: kernel rejects absent constant; alias accepted in isolated admitted copy",
+    "control Classical.choice: kernel rejects absent constant; alias accepted in isolated admitted copy",
+    "control Quot.sound: kernel rejects absent constant; alias accepted in isolated admitted copy"
+  ]
+}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\small]
+\fill[Mist] (0,0) rectangle (156,48);
+\draw[Slate,-Stealth] (11,9)--(107,9) node[right]{$\beta\Delta$};
+\draw[Slate,-Stealth] (11,9)--(11,42) node[above right]{Excited weight};
+\draw[Bronze,very thick,domain=0:6,samples=100,smooth,variable=\t]
+  plot ({11+15.2*\t},{9+58/(1+exp(\t))});
+\fill[Bronze] (11,38) circle (.85);
+\node[text=Ink,anchor=east] at (9,38){$\tfrac12$};
+\foreach \t in {0,2,4,6}{
+  \draw[Slate] ({11+15.2*\t},9)--++(0,-.9) node[below]{\t};
+}
+\node[align=left,anchor=north west,inner sep=0pt] at (111,35)
+ {\textbf{Two energy levels}\\[2pt] $0$ and $\Delta>0$\\[3pt] $p_{\rm exc}=(1+e^{\beta\Delta})^{-1}$\\[3pt]
+ \scriptsize Positive at every finite $\beta$.};
+\end{tikzpicture}

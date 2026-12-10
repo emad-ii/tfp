@@ -1,0 +1,3 @@
+'Foundation.ForecastDetermination.regret_eq_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ForecastDetermination.strict_truthfulness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ForecastDetermination.common_log_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

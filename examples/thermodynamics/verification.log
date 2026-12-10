@@ -1,0 +1,170 @@
+Historical real-valued comparison only. The active two-level example uses native-receipt.json and replay_native.py.
+
+Checking Foundation.Refinement
+Checking Foundation.Probability
+Checking Foundation.IntervalProduct
+Checking Foundation.Entropy
+Checking Foundation.InformationCharacterization
+Checking Foundation.Updating
+Checking Foundation.ProjectionGeometry
+Checking Foundation.MaxEnt
+Checking Foundation.ProbabilityExtensions
+'Foundation.ProbabilityExtensions.renyiMoment_hierarchical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.renyiMoment_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.renyi2_nonneg_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.prior_point_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.ProductReadout.prob_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.ProductReadout.prob_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.ProductReadout.prob_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.ProductReadout.null_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.monotone_faithful_inputs_can_coalesce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.renyiMoment_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.renyiMoment_weighted_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.renyi_not_weighted_accounting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.completion_iff_no_cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.no_attainment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.prior_report_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.PartialJoin.graph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.PartialJoin.domain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProbabilityExtensions.PartialJoin.calibration_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProbabilityExtensions.PartialJoin.additive_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking Foundation.KLEnvelope
+Checking Foundation.Alternation
+Checking Foundation.AlternationOrder
+Checking Foundation.BranchCostTilt
+'Foundation.BranchCostTilt.marginal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.BranchCostTilt.marginal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.BranchCostTilt.joint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.BranchCostTilt.joint_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Foundation.ProjectionExtensions
+'Foundation.ProjectionExtensions.interior_tilt_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.complexity_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.complexity_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.complexity_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.no_finite_gibbs_at_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.gibbs_mean_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.gibbs_mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.complexity_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.all_attainments' depends on axioms: [propext, Quot.sound]
+'Foundation.ProjectionExtensions.finite_retention_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProjectionExtensions.accounting_retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.all_infinite_is_not_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.relabel_retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.product_cost_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.factorwise_full_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.joint_optimizers_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.free_branch_keeps_prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.marginal_preserved_iff_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProjectionExtensions.joint_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.simultaneous_moment_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Foundation.ProjectionExtensions.supported_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.one_pass_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ProjectionExtensions.commuting_one_pass_on_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking Foundation.QuantitativeCascade
+'Foundation.QuantitativeCascade.atoms_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.event_from_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.atoms_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.finite_opt_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.counting_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.retention_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.paths_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.QuantitativeCascade.quantitative_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.FiniteGibbs
+'Sphere.Thermodynamics.kl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.kl_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.gibbs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.exact_free_energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.gibbs_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.fixed_mean_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.MUCompletion
+'Sphere.Thermodynamics.mu_accounting_determines_energy_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Sphere.Thermodynamics.counting_thermo_maxent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.FourLawCore
+'Sphere.Thermodynamics.product_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.energy_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.convex_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.preserves_full_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.preserves_lower_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.SecondLaw
+'Sphere.Thermodynamics.stationary_kl_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.Collapse
+'Sphere.Thermodynamics.channel_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.kl_contraction_iff_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.free_energy_monotone_iff_gibbs_stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking Thermodynamics.EpistemologyBridge
+'Sphere.Thermodynamics.gibbs_free_energy_from_epistemology' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.GroundLimit
+'Sphere.Thermodynamics.GroundLimit.gibbs_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.GroundLimit.gibbs_ground_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.GroundLimit.entropy_ground_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.GroundLimit.counting_ground_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.GroundLimit.counting_entropy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.ThermalSlope
+'Sphere.Thermodynamics.hasDeriv_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.hasDeriv_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.hasDeriv_energy_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.mean_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.MeanSelection
+'Sphere.Thermodynamics.cold_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.existsUnique_positive_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.ConverseTests
+'keeps_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_hidden_interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.Determination
+'Sphere.Thermodynamics.reversible_entropy_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.canonical_readouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.mu_entails_finite_thermodynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.FiniteCooling
+'Sphere.Thermodynamics.finite_support_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.proper_ground_face_unattainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.CascadeEntry
+'Sphere.Thermodynamics.mu_cascade_thermal_determination' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.StructuralStress
+'Sphere.Thermodynamics.recover_comparison_by_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.energy_fibre_is_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.same_mean_not_same_energy_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.reset_raises_equilibrium_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thermodynamics.Conservation
+'Sphere.Thermodynamics.shell_preserving_iff_zero_square_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking Thermodynamics.HamiltonianReadout
+'Sphere.Thermodynamics.two_temperatures_recover_energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.two_temperatures_force_same_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 31 modules
+'Sphere.Thermodynamics.report_fibre_is_mean_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.fixed_spectrum_does_not_fix_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.three_level_exchange_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.three_level_product_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Thermodynamics.thermal_determination_from_preparation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Sphere.Thermodynamics.normalized_exchange_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: 34 modules including the three preparation and exchange files.

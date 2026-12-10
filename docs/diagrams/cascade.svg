@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="605" viewBox="0 0 960 605" role="img" aria-labelledby="title desc">
+  <title id="title">Intelligent Epistemology: how MU generates the method</title>
+  <desc id="desc">A valid inference from consistent grounds witnesses MU. The method compares complete answers and retains everything the grounds support. With explicit calibration conditions probability is determined, with exact accounting KL is determined, and with a reference and minimum-departure question, the same projection supplies a starting belief or an update.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="m2 2 5 3-5 3" fill="none" stroke="#9f672a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b19a79" opacity=".16"/></pattern>
+  </defs>
+  <rect width="960" height="605" rx="26" fill="#faf6ec"/>
+  <rect x="12" y="12" width="936" height="581" rx="19" fill="none" stroke="#d7c6a8"/>
+  <path d="M31 107h898M31 559h898" stroke="#d7c6a8"/>
+  <path d="M26 110h908v445H26z" fill="url(#grid)"/>
+  <g fill="#15263a">
+    <text x="46" y="50" fill="#8b541e" font-family="Arial,sans-serif" font-weight="700" font-size="14" letter-spacing="3.4">INTELLIGENT EPISTEMOLOGY · THE CASCADE</text>
+    <text x="46" y="86" font-family="Georgia,serif" font-size="31">One method, four quantitative laws</text>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="46" y="129" width="868" height="81" rx="12" fill="#15263a"/>
+    <text x="68" y="156" fill="#f0c994" font-size="14" font-weight="700" letter-spacing="2.2">01 / MU</text>
+    <text x="68" y="188" fill="#fff6e8" font-family="Georgia,serif" font-size="29">Consistent inference is possible.</text>
+    <text x="892" y="178" fill="#e4d5bd" text-anchor="end" font-size="17">Witness: P ⊢ P from a consistent premise</text>
+    <path d="M480 212v22" stroke="#9f672a" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <rect x="46" y="240" width="868" height="82" rx="12" fill="#fffdf7" stroke="#d7c6a8"/>
+    <text x="68" y="268" fill="#8b541e" font-weight="700" font-size="14" letter-spacing="2.2">02 / THE METHOD</text>
+    <text x="68" y="300" fill="#15263a" font-family="Georgia,serif" font-size="26">Return the full answer the grounds support.</text>
+    <text x="892" y="273" fill="#4b5965" text-anchor="end" font-size="17"><tspan x="892">Retain real distinctions.</tspan><tspan x="892" dy="23">Ignore presentation alone.</tspan></text>
+    <path d="M480 324v22" stroke="#9f672a" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <rect x="46" y="352" width="868" height="190" rx="12" fill="#fffdf7" stroke="#d7c6a8"/>
+    <text x="68" y="380" fill="#8b541e" font-weight="700" font-size="14" letter-spacing="2.2">03 / THE QUANTITATIVE CASCADE · THEOREM 8.1</text>
+    <g fill="#f3e8d5">
+      <rect x="68" y="399" width="233" height="106" rx="9"/><rect x="364" y="399" width="233" height="106" rx="9"/><rect x="660" y="399" width="232" height="106" rx="9"/>
+    </g>
+    <g stroke="#9f672a" stroke-width="2.2" marker-end="url(#arrow)"><path d="M309 452h45"/><path d="M605 452h45"/></g>
+    <g fill="#15263a" font-family="Georgia,serif" font-size="25">
+      <text x="83" y="436">Probability</text><text x="379" y="436">KL divergence</text><text x="675" y="436">KL projection</text>
+    </g>
+    <g fill="#394958" font-size="16"><text x="83" y="464">From calibrated plausibility</text><text x="83" y="484">and composition</text><text x="379" y="464">From exact accounting</text><text x="379" y="484">of changes in belief</text><text x="675" y="464">Completion and revision,</text><text x="675" y="484">with a stated reference</text></g>
+    <text x="68" y="527" fill="#4b5965" font-size="15">Projection answers the specified minimum-departure question. A family stays a family until the grounds name one point.</text>
+    <text x="46" y="582" font-size="13" letter-spacing="1.3" fill="#8b541e">PAPER §§2–3, 8–12</text>
+    <text x="914" y="582" font-size="13" fill="#4b5965" text-anchor="end">Counting reference → maximum entropy.</text>
+  </g>
+</svg>

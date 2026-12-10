@@ -1,0 +1,24 @@
+Exact one-observation randomized binary minimax: strict Lean replay and dependency audit
+Baseline: 1bfef092c3b12b28b020db4bcfbc2c3080ef6158
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib checkout: d13f23b723b8a846827a245b89c10fc7d3f11612
+Proof SHA-256: 3da933f6e89a899bf76f6a3876cd750750c69ca9b796f0cae8dfa174cddcf922
+Replay from manuscript/lean with compatible cached dependency builds on LEAN_PATH:
+$ lean -DwarningAsError=true -E warning Foundation/ObservationalDecision.lean
+Exit 0, no diagnostics.
+
+Replay the identical source with #print axioms appended for every public declaration:
+'Foundation.ObservationalDecision.ValidRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.lowSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.highSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.HasMinimaxSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.minimax_of_sum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.minimax_of_one_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.bernoulli_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.one_third_vs_two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.equal_predictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.zero_vs_one_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.one_half_vs_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Foundation.ObservationalDecision.zero_vs_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0, no proof warnings. Allowlist: propext, Classical.choice, Quot.sound.
+Scope: this module only; no whole-repository rebuild or paper verification is implied.

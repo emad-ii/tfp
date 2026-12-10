@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this paper or formalization, please cite the manuscript."
+title: "The First Principle"
+type: software
+version: "2026-12-10"
+date-released: 2026-12-10
+authors:
+  - family-names: Mostaque
+    given-names: Emad
+repository-code: "https://github.com/emad-ii/tfp"
+preferred-citation:
+  type: report
+  title: "Intelligent Epistemology: MU and Epistemic Zero"
+  authors:
+    - family-names: Mostaque
+      given-names: Emad
+  year: 2026
