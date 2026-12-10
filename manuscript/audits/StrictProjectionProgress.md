@@ -1,5 +1,7 @@
 # §11.3: strict uniqueness of an attained measure-space KL optimum
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Strict local replay:** `cd lean && lake env lean -DwarningAsError=true Foundation/StrictProjection.lean`, Lean 4.34.1, exit 0. Only this module and this report were added. No placeholder, custom axiom, or unsafe declaration.
 
 | Lean endpoint, under `Foundation.StrictProjection` | What it proves |

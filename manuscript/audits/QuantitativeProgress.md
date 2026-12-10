@@ -1,5 +1,7 @@
 # §8.1: substantive quantitative cascade
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 `Foundation/QuantitativeCascade.lean` passes `lake env lean -DwarningAsError=true Foundation/QuantitativeCascade.lean`. All eight public theorem audits report only propext, Classical.choice, Quot.sound; no placeholders or custom axioms.
 
 ## One shared finite problem

@@ -1,5 +1,7 @@
 # Decision chapters: claim-to-proof map
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Fresh local, strict replay: `cd lean && lake env lean -DwarningAsError=true Foundation/DecisionExtensions.lean`, Lean 4.34.1, exit 0. Source SHA-256: `e6bf630a5bd132262f7b42862018914e3eb32363ba2ac1a0d3a4722eaa6481e3`. The 25 public endpoints print kernel dependencies; all are subsets of `propext, Classical.choice, Quot.sound`. No placeholder, project axiom or unsafe declaration. The module is independently importable. All declarations below are in `Foundation.DecisionExtensions`. The parent workspace controls the aggregate import, working TeX and overall ledger.
 
 | Source | Status | Exact scope and Lean endpoint |

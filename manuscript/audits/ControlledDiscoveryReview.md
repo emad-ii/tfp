@@ -1,5 +1,7 @@
 # Intelligent Epistemology: whole-paper stress test
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Baseline: the 84-page audited manuscript and Lean map at 9b328c2.
 Controlled Discovery used three independent Ultra manuscript passes
 (1–10, 11–18, 24–33) and a direct reconstruction of 19–23.

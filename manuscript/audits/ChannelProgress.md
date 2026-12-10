@@ -1,5 +1,7 @@
 # Channel and calibration endpoints (working edition)
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Strict direct replay from `lean/`: `lake env lean -DwarningAsError=true Foundation/ChannelExtensions.lean` exited **0**. All 30 public theorems and the cited library martingale theorem printed only propext, Classical.choice, Quot.sound or no axioms. No source text was changed here.
 
 | Proposition | Coverage and scope |

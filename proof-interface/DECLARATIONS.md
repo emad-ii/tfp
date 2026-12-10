@@ -1,5 +1,7 @@
 # Elaborated statement dependency inventory
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../docs/VERIFY.md).
+
 One row per distinct declaration in the numbered and companion maps. Names are direct project references in the elaborated type, not proof axioms or a transitive definition count. An empty row has no direct Foundation reference.
 
 | Lean declaration | Direct project symbols in its type |

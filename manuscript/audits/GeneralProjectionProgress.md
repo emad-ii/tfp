@@ -1,5 +1,7 @@
 # §11.4: exponential families on general measure spaces
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 The mathematically substantive extension is checked, not a finite reduction and not a stationary-multiplier premise. Strict Lean 4.34.1 replay: `cd lean && lake env lean -DwarningAsError=true Foundation/GeneralProjection.lean`, exit 0. All five audited declarations depend only on standard Lean axioms. This lane added only `lean/Foundation/GeneralProjection.lean` and this report.
 
 ## Exact endpoint

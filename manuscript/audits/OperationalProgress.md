@@ -1,5 +1,7 @@
 # Operational lifting: §9.1 with one joint realization condition
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Lean module:** `Foundation/OperationalLifting.lean`. The preferred entry point is `Foundation.OperationalLifting.Raw.operational_from_disjoint`. Apply `BooleanCascade.Operational.conditional_probability` to its result for the one normalized probability coordinate and the laws of §9.2.
 
 ## Domain and reduction

@@ -1,5 +1,7 @@
 # What the cascade needs
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../docs/VERIFY.md).
+
 ## The main change
 
 The published quantitative cascade takes a ProductReadout. Its meet field already states multiplication on the product scale. The original library derives that scale upstream in the Boolean cascade, where it constructs the readout locally. Both proofs are valid. The join was not exposed in the headline entry point.

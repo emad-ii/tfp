@@ -10,9 +10,7 @@ export function TfpProofNote({ children }: { children?: ReactNode }) {
         What Lean checks
       </h3>
       <p className="mt-3 text-base leading-relaxed">
-        Lean 4 checks the paper’s ten listed mathematical results under their
-        stated premises, with zero Lean axiom dependencies. The paper and book
-        present the philosophical arguments separately.
+        Lean checks the paper’s ten listed mathematical results and two supplements under their stated conditions, with zero axiom dependencies. The philosophical arguments are presented separately.
       </p>
       <p className="mt-3 text-base leading-relaxed">
         The reader notebook works through the fair-coin example. To replay

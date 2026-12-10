@@ -1,5 +1,7 @@
 # Independent manuscript / Lean scope audit
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Reviewed the working TeX and the actual theorem signatures, not just status labels. No edited manuscript or release files.
 
 | Claim | Result of review |

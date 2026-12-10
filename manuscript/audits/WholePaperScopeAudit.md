@@ -1,5 +1,7 @@
 # Whole-paper Lean scope stress test
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Baseline: the local revised paper and source at a623d83. Constructed as a
 separate review branch; no change to the archival release or the book.
 

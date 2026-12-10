@@ -1,5 +1,7 @@
 # One foundation, explicit local data: method and empirical quotient
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Source**: working MU revision, §§3–6, 19, 25. The theorem numbers below are the IDs used in CLAIMS.md. This note concerns the specified working revision, not the unchanged public PDF. It does not certify the rest of the manuscript.
 
 **What the root says**: MU asserts the existence of a valid inference from consistent grounds. The direct identity certificate needs a consistent premise and validity at that premise, not a prior, selector, operator, or learning law. When later arguments say “for a consequence relation,” “for an answer groupoid,” or “under a law on histories,” these are arguments about the *specified subject*, not implicit components of MU. Theorems about such inputs should not carry an unused MU binder to suggest a stronger entailment.

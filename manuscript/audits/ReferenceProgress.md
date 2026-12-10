@@ -1,5 +1,7 @@
 # Reference families, learning, inferential norms
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Module: `lean/Foundation/ReferenceFamilies.lean`. No changes to the manuscript or frozen releases. The file arranges each branch by what its question supplies; none of these branch premises is silently packed into MU.
 
 | Claim | Checked endpoint and exact scope |

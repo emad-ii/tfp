@@ -1,5 +1,7 @@
 # What can we delete?
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../docs/VERIFY.md).
+
 Start at the desired conclusions and trace only the terms the proofs use. Placeholders do not count; neither does changing the wording of a premise to match the conclusion. The foundational assertion is **MU: a consistent valid inference exists**. A single specified model of inference can witness it. The test below concerns implications between mathematical statements, not whether the world uses a particular model.
 
 | Desired result | Shortest verified route | What breaks, or remains open, on deletion |

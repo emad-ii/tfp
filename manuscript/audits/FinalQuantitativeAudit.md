@@ -1,5 +1,7 @@
 # Final quantitative audit: manuscript against Lean
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Read-only audit of working `mu-revision/Intelligent_Epistemology_MU_Revised.tex` and the current Lean sources in §§9.3–12.9, 13–14 and 32. This distinguishes exact conditional statements, ordinary proof repairs, and unbundled claims. It does not change either source. Hypotheses below are local to their stated branch; none are an additional foundational postulate.
 
 ## Corrections that affect mathematical meaning

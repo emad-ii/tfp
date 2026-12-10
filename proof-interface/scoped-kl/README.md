@@ -1,5 +1,7 @@
 # The scoped KL theorem (§10.5), without additional kernel axioms
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 On a shared calibrated scalar carrier, fix the marked logarithmic
 coordinate. An admissible cost obeys exact final-state branch accounting
 and is faithful on supported finite laws. `Edition.ScopedKL.unique_up_to_scale`

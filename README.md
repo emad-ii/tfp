@@ -16,7 +16,7 @@ Suppose two mechanisms both predict a fair coin. No sequence of heads and tails 
 
 ## Formal verification
 
-Lean checks the **ten results in the paper's verification section**, under their stated conditions, with zero axiom dependencies. The paper discusses the philosophical arguments and wider mathematical background separately. The [finite odds supplement](manuscript/CLAIMS.md#supplement-softmax-before-kl) checks the discrete softmax argument before any cost is introduced. The [paired-mark supplement](manuscript/CLAIMS.md#supplement-the-cost-of-a-paired-mark) identifies the finite KL cost from two readings of the same count event.
+Lean checks the **ten results in the paper's verification section and two supplements** under their stated conditions, with zero axiom dependencies. The paper discusses the philosophical arguments and wider mathematical background separately. The [finite odds supplement](manuscript/CLAIMS.md#supplement-softmax-before-kl) checks the discrete softmax argument before any cost is introduced. The [paired-mark supplement](manuscript/CLAIMS.md#supplement-the-cost-of-a-paired-mark) identifies the finite KL cost from two readings of the same count event.
 
 [Paper-to-Lean map](manuscript/CLAIMS.md) · [Verification guide](docs/VERIFY.md) · [Release files](docs/RELEASE.md)
 
@@ -26,7 +26,9 @@ Lean checks the **ten results in the paper's verification section**, under their
 
 [Read the three-page note](examples/thermodynamics/thermodynamics.pdf) · [See the Lean proof](examples/thermodynamics/NativeThermodynamics.lean) · [Run the checks](examples/thermodynamics/README.md)
 
-A finite two-level preparation determines a Gibbs law. One zero-axiom Lean theorem connects it to the product, energy-balance, free-energy and cold-limit results.
+In this worked example a specified two-level preparation determines the Gibbs law for that model. One zero-axiom Lean theorem connects it to the product, energy-balance, free-energy and cold-limit results. The example does not select a physical spectrum.
+
+The [dated archive](docs/RELEASE.md#historical-material) uses a different paper and proof package. It is not the current verification path.
 
 ## Citation
 

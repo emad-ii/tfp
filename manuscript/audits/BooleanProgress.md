@@ -1,5 +1,7 @@
 # One Boolean probability theorem, and the exact remaining premise
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Module:** `Foundation/BooleanCascade.lean` in the working supplement.
 
 **Main endpoint:** `Foundation.BooleanCascade.Operational.conditional_probability`. It starts with the original strict associative conjunction, the unregraduated conditional readout, the original partial disjoint-sum operation and its rational refinements. No numerical product or numerical sum is assumed for the input scale. It invokes §9.5 to construct the first coordinate, conjugates the same partial disjoint graph without changing admissible pairs, then invokes §9.6 to obtain the final coordinate. It returns one continuous increasing order isomorphism; conditional multiplication on positive events; inclusion–exclusion; complementation; zero joint mass on null events; and uniqueness of the continuous normalized disjoint-additive scale. The next context is the actual Boolean meet (Cwedge A), not an unrelated parameter.

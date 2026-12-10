@@ -1,5 +1,7 @@
 # §11.2: Certificate for the complete reference-indexed answer
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Lean module:** `Foundation/CompletionCertificate.lean`. The score is optional on the feasible domain, with an admitted score ordered in an arbitrary linear order. Missing or excluded scores are **not** admitted ties. This is a theorem about an explicitly named optimization problem; it supplies no extra foundational premise and does not determine which references a problem permits.
 
 ## Four mutually exclusive outcomes

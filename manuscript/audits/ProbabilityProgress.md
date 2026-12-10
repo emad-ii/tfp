@@ -1,5 +1,7 @@
 # From rational subdivisions to probability, exact accounting and prior reports
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 **Scope.** This continuation addresses §§8–11 of the working MU revision. MU is the same single existential assertion. The laws below classify the named objects *given their local domains*. Neither Boolean/scalar/realisation structure, an exact accounting law, nor the task of choosing least departure follows as a new premise from bare existence of consistent inference.
 
 ## Claim ledger

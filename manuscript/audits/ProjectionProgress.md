@@ -1,5 +1,7 @@
 # Projection chapters: claim-to-proof map
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../../docs/VERIFY.md).
+
 Strict Lean 4.34.1 replay: `cd lean && lake env lean -DwarningAsError=true Foundation/ProjectionExtensions.lean`, exit 0. All 23 paper-facing endpoints print only standard kernel dependencies; no placeholders, custom axioms or unsafe declarations. All endpoint names belong to `Foundation.ProjectionExtensions` unless otherwise indicated. Only this module and the present progress file were added.
 
 | Claim | Status | Exact scope and evidence |

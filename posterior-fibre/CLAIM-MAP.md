@@ -1,5 +1,7 @@
 # Intelligent Epistemology: observational fibres
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../docs/VERIFY.md).
+
 ## Which version?
 
 The November 29 baseline names §9.5 “Multiplicative representation of conjunction” and §17.2 “Posterior Convergence”, but lists them as partial and open. Those are not the statuses in the November 30 **MU Working Revision** of the Alternation package. Its final map verifies the 87 headings (kind, number, title and order) against both the paper and the rendered PDF. It contains 212 references to 191 distinct paper-facing declarations in 59 reachable Foundation modules. The separate audit examined 1,154 project theorems; its transitive axiom set was exactly the three standard axioms. These final build logs supersede the running checkpoint's earlier counts.

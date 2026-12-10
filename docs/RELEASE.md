@@ -10,3 +10,7 @@ The tag dated 10 December 2026 is a historical snapshot. Older proof materials r
 The softmax supplement derives the finite bit law from relative odds before KL. The revised §10 separates the fixed-partition update from the extra accounting comparison that identifies its numerical cost. The archival tag is unchanged.
 
 The paired-mark supplement checks the correspondence between one count event, its before and revised probability readings, and the existing finite KL evaluator.
+
+## Historical material
+
+The [dated tag](https://github.com/emad-ii/tfp/tree/2026-12-10) preserves the earlier 87-result paper and its verification assets. The notes under `manuscript/audits/`, earlier proof interfaces, posterior-fibre work and dated downloads refer to that generation of the work. Where those records list standard Lean axioms, the entries apply to the historical proofs, not to the current finite release. For the current paper and notebooks, use the links above.

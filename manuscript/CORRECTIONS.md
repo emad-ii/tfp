@@ -1,5 +1,7 @@
 # Mathematical changes to the working manuscript
 
+> Historical working record. For the current paper and its zero-axiom Lean audit, see the [verification guide](../docs/VERIFY.md).
+
 The numbered correspondence is with the 81-page paper, not the book. Historic release files were not edited. “Checked” in CLAIMS.md is always about the indicated theorem and its *stated* domain, not the truth of philosophy expressed around it.
 
 | Section | What changed and why |
