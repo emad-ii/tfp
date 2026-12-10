@@ -28,8 +28,6 @@ Lean checks the **ten results in the paper's verification section and two supple
 
 In this worked example a specified two-level preparation determines the Gibbs law for that model. One zero-axiom Lean theorem connects it to the product, energy-balance, free-energy and cold-limit results. The example does not select a physical spectrum.
 
-The [dated archive](docs/RELEASE.md#historical-material) uses a different paper and proof package. It is not the current verification path.
-
 ## Citation
 
 Emad Mostaque. *Intelligent Epistemology: MU and Epistemic Zero*. Intelligent Internet, 2026. [Canonical paper](https://github.com/emad-ii/tfp/blob/main/manuscript/Intelligent%20Epistemology.pdf).

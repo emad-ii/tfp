@@ -12,4 +12,4 @@ With Python 3 and elan installed, run from the repository root:
 
     python3 examples/thermodynamics/replay_native.py
 
-The script compiles the example and its dependencies using Lean 4.34.1, checks the declaration closure in an initially empty kernel, and reloads the verified image in another process. It requires no Mathlib. The earlier real-valued comparison sources are retained in [Thermodynamics](Thermodynamics); they are not used by this example.
+The script compiles the example and its dependencies using Lean 4.34.1, checks the declaration closure in an initially empty kernel, and reloads the verified image in another process. It requires no Mathlib.

@@ -1,5 +1,0 @@
-import Foundation.IntervalProduct
-import Foundation.Probability
-#print axioms Foundation.IntervalProduct.Law.real_interval_product
-#print axioms Foundation.IntervalProduct.Law.commutative
-#print axioms Foundation.Probability.singleton_conjunction_no_endpoint_regraduation

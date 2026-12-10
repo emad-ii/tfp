@@ -1,6 +1,0 @@
-combined	371	0	0	0	false
-control propext: kernel rejects absent constant; alias accepted in isolated admitted copy
-control Classical.choice: kernel rejects absent constant; alias accepted in isolated admitted copy
-control Quot.sound: kernel rejects absent constant; alias accepted in isolated admitted copy
-complete	3 declarations	1 modules
-image-verified	371	0	0	0	false

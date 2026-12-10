@@ -1,3 +1,0 @@
-PASS: 1190 local theorem declarations and 501 definitions or opaque declarations; transitive axioms: [propext,
- Classical.choice,
- Quot.sound].

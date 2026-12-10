@@ -1,4 +1,0 @@
-StrictAudit mutation controls, Lean v4.34.1, 9 December 2026 UTC.
-PASS: 2 local theorem declarations and 1 definitions or opaque declarations; transitive axioms: [].
-AuditAxiom.lean:10:0: error: project axiom: unexpectedLocalAxiom
-AuditDef.lean:10:0: error: nonstandard axiom leakedTrust in unusedDefinition

@@ -12,7 +12,3 @@ propositional extensionality, classical choice, quotient soundness or custom
 axioms. No Mathlib installation is needed for this verification. The proof
 uses the stated mathematical premises of each result. MU is an object-level
 statement; it does not replace the proof assistant’s rules.
-
-Files under audits/, lean/, optional/ and verification/ preserve earlier
-working material, including results checked with Mathlib and its standard
-axioms. They are not the canonical verification path.

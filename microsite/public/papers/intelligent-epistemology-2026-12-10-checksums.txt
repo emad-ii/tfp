@@ -1,5 +1,0 @@
-fc614cdade6ac064389560b21ff224ba755097ed6d879b42c2d4be81d5270ee6  intelligent-epistemology-2026-12-10-read.ipynb
-d73896218b72cf596427483b8e79a91811334b58646941771181683bb5f96238  intelligent-epistemology-2026-12-10-source.zip
-5f5b0c2e17bacf82b37e926e9207408c0df4b9c4692b1d2bfa3eb5469b26cff2  intelligent-epistemology-2026-12-10-verification.txt
-cf8a4750d10e0876de9ee3f55871f0b664ff8380c6cd59f2de7f49a880135ad5  intelligent-epistemology-2026-12-10-verify.ipynb
-8dfb43fccb99d1c1c9d95b89c9464b9778987816b3b78e6d4d890db49e187ffb  intelligent-epistemology-2026-12-10.pdf
