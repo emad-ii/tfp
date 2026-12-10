@@ -16,7 +16,7 @@ Suppose two mechanisms both predict a fair coin. No sequence of heads and tails 
 
 ## Formal verification
 
-Lean checks the **ten results in the paper's verification section**, under their stated conditions, with zero axiom dependencies. The paper discusses the philosophical arguments and wider mathematical background separately. The [finite odds supplement](manuscript/CLAIMS.md#supplement-softmax-before-kl) checks the discrete softmax argument before any cost is introduced.
+Lean checks the **ten results in the paper's verification section**, under their stated conditions, with zero axiom dependencies. The paper discusses the philosophical arguments and wider mathematical background separately. The [finite odds supplement](manuscript/CLAIMS.md#supplement-softmax-before-kl) checks the discrete softmax argument before any cost is introduced. The [paired-mark supplement](manuscript/CLAIMS.md#supplement-the-cost-of-a-paired-mark) identifies the finite KL cost from two readings of the same count event.
 
 [Paper-to-Lean map](manuscript/CLAIMS.md) · [Verification guide](docs/VERIFY.md) · [Release files](docs/RELEASE.md)
 

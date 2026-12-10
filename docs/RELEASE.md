@@ -8,3 +8,5 @@
 The tag dated 10 December 2026 is a historical snapshot. Older proof materials retained for reproducibility are not the verification path for the current paper.
 
 The softmax supplement derives the finite bit law from relative odds before KL. The revised §10 separates the fixed-partition update from the extra accounting comparison that identifies its numerical cost. The archival tag is unchanged.
+
+The paired-mark supplement checks the correspondence between one count event, its before and revised probability readings, and the existing finite KL evaluator.

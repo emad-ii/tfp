@@ -27,6 +27,9 @@ class ReleaseChecks(unittest.TestCase):
     def test_exact_odds_stress_cases(self):
         subprocess.run([sys.executable, "tests/odds_controls.py"], cwd=ROOT, check=True)
 
+    def test_exact_paired_mark_cases(self):
+        subprocess.run([sys.executable, "tests/marked_type_controls.py"], cwd=ROOT, check=True)
+
     def test_reader_notebook_runs(self):
         p = ROOT / "notebooks/read-intelligent-epistemology.ipynb"
         j = json.loads(p.read_text())

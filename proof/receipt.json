@@ -106,6 +106,7 @@
     "Edition/MarkedRationalEnvelope.lean": "f1b1124de2faed05f35a02994e45ca3df56b1930f4c98eadc495829bc6f5bdfc",
     "Edition/MarkedSignalDetermination.lean": "85007d6aab47405289803bfe8bf783d86a7bffacb95315e7bf1106a4079bdd4b",
     "Edition/MarkedSupportOrder.lean": "215a9b14d06728c398cc40d7940230c46aad6f11249f913e3a08a76e5845cc35",
+    "Edition/MarkedTypeReading.lean": "2a5bb566b7b345aa5203e0714bb3d844bccda33c2bb97267dd8f64a59cb855b4",
     "Edition/MeasuredDistributivity.lean": "89c2e554adf1e435a22bd8728ae1b87beac3fffe27cee3d60ac1ef83ccc2a7c3",
     "Edition/MeasuredEntropy.lean": "51fb715cac6837066a5258aaa8b0cb58ba685379c1a4bf8876fd73518dcf769a",
     "Edition/MeasuredJointLaw.lean": "90143250b04e094f6eb9539687961bc39ab7fc7a8f2c9c4e28bc56daf5039272",
@@ -31193,6 +31194,256 @@
       "kind": "theorem",
       "name": "_private.Edition.MarkedSupportOrder.0.Edition.MarkedSupportOrder.value_ext",
       "kernel_count": 71,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.before_reading_iff",
+      "kernel_count": 204,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType",
+      "kernel_count": 49,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType._f",
+      "kernel_count": 48,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType._sunfold",
+      "kernel_count": 50,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType.match_1",
+      "kernel_count": 11,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.listedType_length",
+      "kernel_count": 85,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.listedType_weight",
+      "kernel_count": 142,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator",
+      "kernel_count": 62,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator._f",
+      "kernel_count": 61,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator._sunfold",
+      "kernel_count": 63,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator.match_1",
+      "kernel_count": 11,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.markNumerator_eq",
+      "kernel_count": 165,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markReading",
+      "kernel_count": 87,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.relativeReading",
+      "kernel_count": 42,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.same_mark_code",
+      "kernel_count": 316,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.same_mark_determines",
+      "kernel_count": 367,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight",
+      "kernel_count": 49,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight._f",
+      "kernel_count": 46,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight._sunfold",
+      "kernel_count": 50,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.wordWeight_perm",
+      "kernel_count": 105,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.appLen",
+      "kernel_count": 73,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.factor",
+      "kernel_count": 88,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.repLen",
+      "kernel_count": 56,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.wordWeight_append",
+      "kernel_count": 114,
+      "axioms": 0,
+      "unsafe": 0,
+      "partial": 0,
+      "quotient_primitive": false
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.wordWeight_replicate",
+      "kernel_count": 114,
       "axioms": 0,
       "unsafe": 0,
       "partial": 0,
@@ -73141,6 +73392,106 @@
       "name": "Edition.MarkedSupportOrder.value"
     },
     {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.before_reading_iff"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType._f"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType._sunfold"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.listedType.match_1"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.listedType_length"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.listedType_weight"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator._f"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator._sunfold"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markNumerator.match_1"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.markNumerator_eq"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.markReading"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.relativeReading"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.same_mark_code"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.same_mark_determines"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight._f"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "definition",
+      "name": "Edition.MarkedTypeReading.wordWeight._sunfold"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "Edition.MarkedTypeReading.wordWeight_perm"
+    },
+    {
       "module": "Edition.MeasuredEntropy",
       "kind": "definition",
       "name": "Edition.MeasuredEntropy.Reads"
@@ -86968,6 +87319,21 @@
     {
       "module": "Init.Data.List.Basic",
       "kind": "definition",
+      "name": "List.replicate"
+    },
+    {
+      "module": "Init.Data.List.Basic",
+      "kind": "definition",
+      "name": "List.replicate._f"
+    },
+    {
+      "module": "Init.Data.List.Basic",
+      "kind": "definition",
+      "name": "List.replicate.match_1"
+    },
+    {
+      "module": "Init.Data.List.Basic",
+      "kind": "definition",
       "name": "List.sum"
     },
     {
@@ -92606,6 +92972,31 @@
       "name": "_private.Edition.MarkedSupportOrder.0.Edition.MarkedSupportOrder.value_ext"
     },
     {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.appLen"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.factor"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.repLen"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.wordWeight_append"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "kind": "theorem",
+      "name": "_private.Edition.MarkedTypeReading.0.Edition.MarkedTypeReading.wordWeight_replicate"
+    },
+    {
       "module": "Edition.MeasuredEntropy",
       "kind": "theorem",
       "name": "_private.Edition.MeasuredEntropy.0.Edition.MeasuredEntropy.equivalent_test"
@@ -96123,6 +96514,21 @@
       "safe_definition": "Edition.LogBracket.steps"
     },
     {
+      "module": "Edition.MarkedTypeReading",
+      "name": "Edition.MarkedTypeReading.listedType._unsafe_rec",
+      "safe_definition": "Edition.MarkedTypeReading.listedType"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "name": "Edition.MarkedTypeReading.markNumerator._unsafe_rec",
+      "safe_definition": "Edition.MarkedTypeReading.markNumerator"
+    },
+    {
+      "module": "Edition.MarkedTypeReading",
+      "name": "Edition.MarkedTypeReading.wordWeight._unsafe_rec",
+      "safe_definition": "Edition.MarkedTypeReading.wordWeight"
+    },
+    {
       "module": "Edition.MeasuredMenu",
       "name": "Edition.MeasuredMenu.least._unsafe_rec",
       "safe_definition": "Edition.MeasuredMenu.least"
@@ -96546,6 +96952,7 @@
     "Edition.FiniteRecords.TreeLift",
     "Edition.IntervalRealization",
     "Edition.LogBracket",
+    "Edition.MarkedTypeReading",
     "Edition.MixedLift",
     "Edition.OperationalReadout",
     "Edition.PositiveSectionMetric",
@@ -96694,7 +97101,7 @@
     "Edition.MarkedHistoryEnvelope"
   ],
   "combined": {
-    "kernel_count": 6898,
+    "kernel_count": 6926,
     "axioms": 0,
     "unsafe": 0,
     "partial": 0,
@@ -96704,7 +97111,7 @@
     "module": "ZeroAxiomKernel",
     "imports": [],
     "extension_entries": 0,
-    "sha256": "beb5dce8e0a78439611a0836f03eec267f3521fe259b7ce40fcdabb9999497c9",
+    "sha256": "1f65b1ee02c5f1b994c82bdbe88f40ba3325df11275be9efd594ef59cad1eabd",
     "kernel_reload": "passed",
     "prelude_client": "passed"
   }

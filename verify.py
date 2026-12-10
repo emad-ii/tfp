@@ -40,10 +40,16 @@ def run():
     labels = re.findall(r"\\begin\{checked\}\[([^\]]+)\]\\label\{([^}]+)\}", tex)
     if labels != [(x["title"], x["label"]) for x in m["results"]]:
         raise ValueError("Paper results differ from the proof map")
+    for item in m.get("supplements", []):
+        if r"\label{" + item["label"] + "}" not in tex:
+            raise ValueError(f"Paper missing checked supplement {item['label']}")
     tool = shutil.which("pdftotext")
     if tool:
         text = subprocess.check_output([tool, str(ROOT / "manuscript/Intelligent Epistemology.pdf"), "-"], text=True)
         collapsed = " ".join(unicodedata.normalize("NFKC", text).split())
+        for item in m.get("supplements", []):
+            if item["title"] not in collapsed:
+                raise ValueError(f"Rendered PDF missing checked supplement {item['title']}")
         last = -1
         for i, (title, _) in enumerate(labels, 1):
             marker = f"Result {i} ({title})"

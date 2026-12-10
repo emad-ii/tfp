@@ -27,3 +27,15 @@ Pair locality and the availability of those comparisons are conditions of
 the result. The monotone extension to all real marks is argued in the text;
 it is not an additional kernel claim. The module imports finite natural
 arithmetic, with no cost, entropy or KL input.
+
+## Supplement: the cost of a paired mark
+
+[Edition.MarkedTypeReading](../proof/Edition/MarkedTypeReading.lean) reads
+one nonempty set of marked words under two finite rational product laws.
+All words have the retained counts. The common multiplicity cancels, and
+the resulting ratio is the exponentiated code used by the existing KL
+evaluator. At fixed revised counts, equality of scores is equivalent to
+equality of the before-probability of this mark, without recovering the whole
+before-law. See the paper's remark “The same record, read against two laws.”
+The finite supported case is checked; the logarithmic interpretation and the
+off-support convention are explained in the paper.

@@ -2,19 +2,19 @@
   "schema": 1,
   "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
   "closure": {
-    "kernel_count": 6898,
+    "kernel_count": 6926,
     "axioms": 0,
     "unsafe": 0,
     "partial": 0,
     "quotient_primitive": false
   },
   "files": {
-    "manuscript/Intelligent Epistemology.pdf": "33144bda6d10dbb27cfee7a8ae0a9fb8ee14166b47e98aba7dac695cf6f145d4",
-    "manuscript/Intelligent Epistemology.tex": "cecfe8e46abab52df1619a46b989e7925a4c1defed58714a27cf388aef7bfc65",
-    "proof/receipt.json": "a4e5c67d16ec518dc79cfbbe69b6e1f4fdb97ad72f064bf72d5fab56c2a13666",
-    "notebooks/artifacts/finite-cascade-source.zip": "d9ff066d396439c1ceaa23fe1e5535d7cbc36dda005c445aec1dafa711ce810a",
-    "notebooks/verify-the-cascade.ipynb": "c0251299504690aa8d2e31e3d0f9bff635bbc780cc2a58de24dc13ac070f279b",
-    "manuscript/CLAIMS.md": "2633df429cb388378c74d5d7445dc25e2bf25398b8a1036ba066ddd4e02af8ba"
+    "manuscript/Intelligent Epistemology.pdf": "0763519d2001330b5a9f16477087932265f9a72eadc07f0be42e1252d5521893",
+    "manuscript/Intelligent Epistemology.tex": "cc2f15a8cd5fb7011ea10360fa3fb66d66a9d2633fbe90f8b361ef5833d63451",
+    "proof/receipt.json": "76e4399d8dbe33e5342a8b6054a9f87c3117c012777e0cd805aba4114ea7adcc",
+    "notebooks/artifacts/finite-cascade-source.zip": "0eea58a752012407261848806456cbed45efe4aa3bcb698927ae39b5791c4a1a",
+    "notebooks/verify-the-cascade.ipynb": "e54055449281577599df3825e2acdc52ee91eb4dad2b6b486001c0f8d5f84e43",
+    "manuscript/CLAIMS.md": "34766f7b757ec23822b4cf9b0ab8f51090f9f77e05af7572f42b2d17627e46af"
   },
   "bundle_files": {
     "CellControls.lean": "1f08062f577cd1e54114b9b31610467bc37567e761269b0fb322acc52eadf7aa",
@@ -117,6 +117,7 @@
     "Edition/MarkedRationalEnvelope.lean": "f1b1124de2faed05f35a02994e45ca3df56b1930f4c98eadc495829bc6f5bdfc",
     "Edition/MarkedSignalDetermination.lean": "85007d6aab47405289803bfe8bf783d86a7bffacb95315e7bf1106a4079bdd4b",
     "Edition/MarkedSupportOrder.lean": "215a9b14d06728c398cc40d7940230c46aad6f11249f913e3a08a76e5845cc35",
+    "Edition/MarkedTypeReading.lean": "2a5bb566b7b345aa5203e0714bb3d844bccda33c2bb97267dd8f64a59cb855b4",
     "Edition/MeasuredDistributivity.lean": "89c2e554adf1e435a22bd8728ae1b87beac3fffe27cee3d60ac1ef83ccc2a7c3",
     "Edition/MeasuredEntropy.lean": "51fb715cac6837066a5258aaa8b0cb58ba685379c1a4bf8876fd73518dcf769a",
     "Edition/MeasuredJointLaw.lean": "90143250b04e094f6eb9539687961bc39ab7fc7a8f2c9c4e28bc56daf5039272",
@@ -310,6 +311,17 @@
         "Edition.OddsSoftmax.odds_forced",
         "Edition.OddsSoftmax.normalized_odds",
         "Edition.OddsSoftmax.binary_calibration_not_enough"
+      ]
+    },
+    {
+      "title": "The same record, read against two laws",
+      "label": "rem:paired-type-reading",
+      "targets": [
+        "Edition.MarkedTypeReading.listedType_length",
+        "Edition.MarkedTypeReading.markNumerator_eq",
+        "Edition.MarkedTypeReading.same_mark_code",
+        "Edition.MarkedTypeReading.before_reading_iff",
+        "Edition.MarkedTypeReading.same_mark_determines"
       ]
     }
   ]

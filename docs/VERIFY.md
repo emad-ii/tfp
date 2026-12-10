@@ -9,4 +9,4 @@ The quick check compares the canonical paper, notebook bundle and exact proof so
 
 The proof covers the [ten results listed in the paper](../manuscript/CLAIMS.md), with their stated premises. It does not verify philosophical interpretation or claim a theorem about infinite sampling. The [thermodynamics example](../examples/thermodynamics/README.md) has its own verification against the dated snapshot.
 
-The [finite odds supplement](../manuscript/CLAIMS.md#supplement-softmax-before-kl) is also included in the same kernel audit.
+The [finite odds supplement](../manuscript/CLAIMS.md#supplement-softmax-before-kl) and the [paired-mark supplement](../manuscript/CLAIMS.md#supplement-the-cost-of-a-paired-mark) are also included in the same kernel audit.

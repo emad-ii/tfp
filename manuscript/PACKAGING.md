@@ -5,7 +5,7 @@ its TeX source, the [Lean sources](../proof/), and the
 [paper-to-Lean map](CLAIMS.md). The [release guide](../docs/VERIFY.md) documents
 the command-line and Colab checks. The manifest and notebook pin the exact
 paper and proof bundle. The kernel receipt checks the declaration closure
-of the ten numbered results and the finite odds supplement.
+of the ten numbered results, the finite odds supplement, and the paired-mark supplement.
 
 The checked closure uses Lean’s type theory but has no dependencies on
 propositional extensionality, classical choice, quotient soundness or custom

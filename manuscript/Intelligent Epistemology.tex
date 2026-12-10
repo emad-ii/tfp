@@ -1055,6 +1055,20 @@ Even agreement on every point cost is insufficient. Extend $t\log t$ by zero at 
 Order-two R\'enyi divergence gives a stronger control. Its cost is $\log\sum_i Q_i^2/P_i$ on supported laws, with zero-mass terms omitted. The sum multiplies across independent products, so the cost is additive there. Its point costs still equal $-\log P_i$, and its fixed-partition minimizer is the same by the quadratic case of Jensen's inequality. For the same binary transition its excess over the point-balance value is $\tfrac14\log(625/432)>0$. Even product additivity and the same point prices leave the weighting of conditional branches undetermined.
 \end{remark}
 
+\begin{remark}[The same record, read against two laws]
+\label{rem:paired-type-reading}
+Consider a record with three heads and one tail, without retaining their order. Let $T$ be the event that a fresh four-toss run has that same count, and let $Q=(3/4,1/4)$ be the recorded proportions. Under independent tosses with the before-reading $P=(1/2,1/2)$, the chance of $T$ is $1/4$. Under $Q$ it is $27/64$. Their ratio is $27/16$. The difference of the two surprises, divided by four, is $\tfrac14\log(27/16)=D_{\mathrm{KL}}(Q\Vert P)$.
+
+The same calculation works for any finite count vector with total $N>0$ and proportions $Q_i=n_i/N$. Ask the same hard question of each product law: did the new run have these counts? The number of orders is common to both readings and cancels:
+\[
+\frac{Q^{\otimes N}(T)}{P^{\otimes N}(T)}
+=\prod_{i:n_i>0}\left(\frac{Q_i}{P_i}\right)^{n_i}.
+\]
+Taking the logarithm per observation gives relative entropy. The argument also works if the mark retains just one order, or any nonempty subset of the orders with these counts, so long as it is the same event in both laws. It uses independent repetitions and a retained count; it needs no rule for averaging costs across branches. When $Q_i>0=P_i$, the before-reading assigns zero probability to the mark, giving an infinite difference.
+
+The record fixes $Q$. It does not reveal a hidden true law $P$. For fixed $Q$ and $T$, two compatible before-laws give the same KL cost exactly when they give the same probability to $T$. If the evidence fixes that probability, it fixes one cost; otherwise the compatible costs are precisely the image of the allowed probabilities $s$ under $s\mapsto N^{-1}\log(Q^{\otimes N}(T)/s)$. Lean checks the finite count form against the same KL evaluator used for the marked update. The determination concerns this pair of readings. The characterization of an arbitrary revision cost has a different scope.
+\end{remark}
+
 \begin{remark}[One divergence, two uses]
 Prior completion and updating use one classified divergence with different reference objects:
 \[
