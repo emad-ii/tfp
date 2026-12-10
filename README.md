@@ -24,9 +24,9 @@ Lean checks the **ten results in the paper's verification section and two supple
 
 ## Worked example: thermodynamics
 
-[Read the three-page note](examples/thermodynamics/thermodynamics.pdf) · [See the Lean proof](examples/thermodynamics/NativeThermodynamics.lean) · [Run the checks](examples/thermodynamics/README.md)
+[Read the note](examples/thermodynamics/thermodynamics.pdf) · [See the Lean proof](examples/thermodynamics/ThermalFamily.lean) · [Run the checks](examples/thermodynamics/README.md)
 
-In this worked example a specified two-level preparation determines the Gibbs law for that model. One zero-axiom Lean theorem connects it to the product, energy-balance, free-energy and cold-limit results. The example does not select a physical spectrum.
+A common rule for comparing additive energy marks determines the finite Gibbs family without a preparation or a prescribed mean. The law applies across spectra and does not choose a physical spectrum or temperature. Lean checks the finite rational results with zero axiom dependencies.
 
 ## Citation
 

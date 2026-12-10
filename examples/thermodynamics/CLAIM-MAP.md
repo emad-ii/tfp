@@ -1,13 +1,12 @@
-# Claim map
+# Thermodynamics: paper-to-Lean map
 
-The [capstone](NativeThermodynamics.lean) is NativeThermodynamics.preparation_cascade. Its dependencies were replayed in an initially empty Lean kernel with zero axioms.
+| Step | Lean declaration | Scope |
+| --- | --- | --- |
+| Relative response | [response_determined, every_rate_admitted](ThermalFamily.lean) | A common multiplicative response on integer marks equals powers of its one-step ratio. Every positive rational ratio is permitted. |
+| Zeroth | [combined_weight](ThermalFamily.lean) | Additive energy grades, a product reference and a common ratio. Normalization and the converse for nonconstant energy grades are written in the note. |
+| First | [energy_balance_iff](ThermalFamily.lean) | Every weighted input ledger balances exactly when each allowed source row balances. Distinguishing heat and work requires a physical protocol. |
+| Second | [free_energy_iff](ThermalFamily.lean) | Relative free energy cannot increase for any rational input iff the transition fixes the full-support equilibrium. |
+| Third | [cold_ground, cold_excited, warm_supported](ThermalFamily.lean) | At the zero-response endpoint only the minimum grades retain weight. Positive responses retain full reference support. The real limiting bound is written in the note. |
+| Combined result | [thermal_cascade](ThermalFamily.lean) | The equilibrium in the stationarity test uses the determined response and reference. The balance test uses the same energy grades. |
 
-| Paper | Checked component and scope |
-| --- | --- |
-| Preparation, mean and temperature | mean_determines_law, exact_equilibrium, gibbs_from_report, inverse_temperature_unique. Exact rational mean on two energy levels, at every positive count scale. The inverse-temperature coordinate is its uniquely determined odds ratio. |
-| Zeroth | product_equilibrium. Product reference, additive energy and a shared temperature ratio. |
-| First | energy_balance, isolated_iff. Finite-flow balance. Every preparation conserves energy iff both cross-level transition counts vanish. |
-| Second | free_energy_iff. The normalized KL gap never increases for any input iff the rational stochastic matrix preserves Gibbs. |
-| Third | cooling. Positive excited weight at every finite step of the doubled-odds family, with a bound that vanishes as the step grows. |
-
-See the [source](NativeThermodynamics.lean) for exact premises and the [receipt](native-receipt.json) for the audit.
+[Exact replay receipt](native-receipt.json) · [Run the audit](README.md)

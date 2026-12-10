@@ -6,10 +6,10 @@ import argparse, hashlib, json, os, re, shutil, subprocess, tempfile
 
 here = Path(__file__).resolve().parent
 proof = here.parents[1] / "proof"
-name = "NativeThermodynamics"
+name = "ThermalFamily"
 pin = "leanprover/lean4:v4.34.1"
 commit = "5045d0056413266e57c625dcd7c365b10e377c52"
-root = name + ".preparation_cascade"
+root = name + ".thermal_cascade"
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()

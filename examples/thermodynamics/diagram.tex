@@ -1,22 +1,29 @@
-\documentclass[tikz,border=9pt]{standalone}
-\definecolor{fairblue}{HTML}{F0F8FF}
-\usetikzlibrary{arrows.meta,positioning}
-\definecolor{ink}{HTML}{1A263A}
-\definecolor{lineink}{HTML}{345579}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,xcolor}
+\definecolor{ink}{HTML}{182535}
+\definecolor{accent}{HTML}{334A76}
+\definecolor{mist}{HTML}{EDF2F6}
+\color{ink}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
 \begin{document}
-\begin{tikzpicture}[font=\sffamily,text=ink,
- head/.style={draw=lineink,fill=fairblue,rounded corners=2pt,inner sep=9pt,align=center,text width=46mm},
- box/.style={draw=lineink!75,rounded corners=2pt,align=center,inner sep=8pt,text width=33mm},
- edge/.style={draw=lineink,semithick,-{Latex[length=2.5mm]}}]
-\node[font=\Large\sffamily\bfseries] at (0,3.3) {Four finite thermodynamic laws};
-\node[head] (ref) at (0,2.35) {Two-level reference\\and preparation};
-\node[head] (g) at (0,0.95) {Retain the measured mean\\Unique Gibbs law and odds};
-\draw[edge] (ref)--(g);
-\node[box] (z) at (-6,-1.0) {\textbf{Zeroth}\\Product equilibrium};
-\node[box] (f) at (-2,-1.0) {\textbf{First}\\Finite energy balance};
-\node[box] (s) at (2,-1.0) {\textbf{Second}\\Free-energy criterion};
-\node[box] (t) at (6,-1.0) {\textbf{Third}\\Ground-state limit};
-\foreach \n in {z,f,s,t} {\draw[edge] (g.south)--++(0,-.32) -| (\n.north);}
-\node[font=\small] at (0,-1.9) {One Lean theorem links the preparation to all four results. Zero axiom dependencies.};
-\end{tikzpicture}
+\sffamily
+{\footnotesize\color{accent} THE FIRST PRINCIPLE \quad / \quad THERMODYNAMICS}\par\medskip
+{\Huge\bfseries What the comparison fixes}\par\smallskip
+The family is determined without a preparation or a prescribed mean.\par\bigskip
+\fcolorbox{accent}{mist}{\parbox{0.94\linewidth}{
+\textbf{Compose additive energy marks}\quad $r(e+f)=r(e)r(f)$, $r(0)=1$.\par\medskip
+\textbf{Determine the relative weights}\quad $r(n)=r(1)^n$.
+\par\medskip\textbf{Normalize}\quad $G_i\propto m_i r(E_i)$.
+}}
+\bigskip
+
+\textbf{Zeroth.} At a common temperature, independent product weights multiply.\par\medskip
+\textbf{First.} Balance for every input is equivalent to balance on every transition row.\par\medskip
+\textbf{Second.} Free energy cannot increase for any input iff the channel fixes equilibrium.\par\medskip
+\textbf{Third.} The cold endpoint retains reference proportions on the lowest supported grades.
+\bigskip
+
+{\small The family does not choose a spectrum, temperature or transition. Lean checks the finite rational statements; the real extension and limit are written in the note.}
 \end{document}

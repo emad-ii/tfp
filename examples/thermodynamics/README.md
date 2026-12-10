@@ -1,15 +1,14 @@
-# Four finite thermodynamic laws
+# The Thermal Family Without a Preparation
 
-[Read the three-page note](thermodynamics.pdf) · [Open the proof map](thermodynamics-proof-map.pdf) · [Read the Lean proof](NativeThermodynamics.lean)
+[Read the note](thermodynamics.pdf) · [Proof map](thermodynamics-proof-map.pdf) · [Lean](ThermalFamily.lean) · [Claim map](CLAIM-MAP.md)
 
-A two-level preparation determines the inverse-temperature ratio and the normalized Gibbs law. One Lean theorem carries that same law through product composition, exact energy conservation and isolation, the free-energy criterion, and the ground-state limit. The model uses the stated energy gap, reference and preparation; it does not select a physical spectrum.
+A common rule for composing energy comparisons determines the Gibbs family on a finite energy grid. No prepared distribution or prescribed mean enters the argument. The family applies to different spectra and reference readings; it does not select them or fix a numerical temperature.
 
-[Paper-to-Lean map](CLAIM-MAP.md) · [Fresh kernel receipt](native-receipt.json)
+Lean checks the rational-grid determination, product weights, exact energy balance, the free-energy criterion, and the cold endpoint. The note gives the extension to real marks and the cold-limit bound as written arguments.
 
-## Reproduce the check
-
-With Python 3 and elan installed, run from the repository root:
+With Python 3 and elan on PATH, run from the repository root:
 
     python3 examples/thermodynamics/replay_native.py
+    python3 examples/thermodynamics/controls.py
 
-The script compiles the example and its dependencies using Lean 4.34.1, checks the declaration closure in an initially empty kernel, and reloads the verified image in another process. It requires no Mathlib.
+The replay builds with Lean 4.34.1, audits the declarations in an initially empty kernel, and reloads the verified image. See the [kernel receipt](native-receipt.json) and [file hashes](SHA256SUMS).

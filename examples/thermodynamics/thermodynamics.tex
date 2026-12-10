@@ -1,93 +1,115 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage[margin=27mm]{geometry}
-\usepackage{amsmath,amssymb,booktabs,microtype}
-\usepackage[svgnames]{xcolor}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning}
-\usepackage[colorlinks,linkcolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.65em}
-\definecolor{ink}{HTML}{1A263A}
-\definecolor{ruleblue}{HTML}{345579}
-\newcommand{\eyebrow}[1]{{\small\color{ruleblue}\textsc{#1}}}
-\newcommand{\KL}{D_{\mathrm{KL}}}
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\newcommand{\KL}{D_{\rm KL}}
+\title{The Thermal Family Without a Preparation}
+\author{Emad Mostaque}
+\date{10 December 2026}
 \begin{document}
-\color{ink}
-\eyebrow{The First Principle \enspace / \enspace Worked example}\\[6pt]
-{\LARGE\bfseries Four finite thermodynamic laws}\\[5pt]
-{\large A two-level determination with no Lean axioms}\\[9pt]
-Emad Mostaque \enspace $\cdot$ \enspace Intelligent Internet \enspace $\cdot$ \enspace December 2026
+\maketitle
+\begin{abstract}
+A common relative-weight rule for additive energy marks determines the
+Gibbs family, without a prepared distribution, a prescribed mean energy,
+or a chosen spectrum. We separate what follows from the family from what
+depends on the allowed transformations. The result is a determination of
+the law across its domain; it does not select the energy levels of a physical system.
+\end{abstract}
 
-\rule{\linewidth}{0.5pt}
+\section{What is being determined?}
+\emph{Intelligent Epistemology} asks which answers survive when a question
+retains only specified distinctions. Here the retained distinction is an
+additive energy mark. The question is how comparing energy grades changes
+relative weights in independently composed comparisons. A finite energy
+list and its positive reference weights index where the answer is evaluated.
+They are not preparations supplying an equilibrium or a target mean.
 
-A system can occupy one of two levels, with energy $0$ or $1$ in chosen units. We will use one preparation to determine a Gibbs equilibrium, then ask how that same equilibrium composes, what counts as isolation, which channels lower its free energy, and what happens as it cools. All the count identities and inequalities in this chain are checked in Lean without adding the standard Lean axioms or proof placeholders.
-
-\section*{The preparation determines the answer}
-
-Write the reference counts as $(r_0,r_1)$ and the preparation counts as $(p_0,p_1)$, all positive integers. Only their normalized ratios matter. For any candidate counts $(q_0,q_1)$ of positive total, retaining the energy reading means retaining the fraction on the excited level:
+Let $r(e)$ be the positive reference-relative multiplier for a grade $e$,
+measured against the neutral mark $0$. Compare a pair of grades with a pair
+of neutral grades, first as a composite and then as separate comparisons.
+Using the same response rule and a product reference, consistency of these
+two calculations gives
 \[
-(p_0+p_1)q_1=(q_0+q_1)p_1.
+  r(0)=1,\qquad r(e+f)=r(e)r(f).
 \]
-The preparation supplies both the constraint and its right-hand side. On two levels, this equation already determines the normalized law. In particular that law is the unique minimum of relative entropy to the reference on the mean-energy fibre. Different count totals need not be equal; they can describe the same probability law.
+This is the composition requirement on the marked comparison. It does not
+follow from the existence of a consistent inference in a domain that has no
+such comparisons. In integer units it forces $r(n)=\rho^n$, where
+$\rho=r(1)>0$. Conversely every positive $\rho$ works. On all nonnegative real
+marks, a monotone response gives $r(e)=e^{-\beta e}$: additivity of $\log r$
+fixes it first on rational grades, and rational upper and lower bounds fix
+it at every grade. The nonincreasing case gives $\beta\ge0$. The axiom-free
+Lean proof checks the integer-grid result with rational readings, not the
+real extension.
 
-What is the inverse temperature? Given positive parameters $a,b$, Gibbs counts at a unit gap are $(r_0 a,r_1 b)$, where $a/b=\exp(\beta)$. The mean equation gives the exact comparison
+For any nonempty finite list with supported energies $E_i$ and positive
+reference readings $m_i$, normalization now gives
 \[
-(r_0p_1)a=(r_1p_0)b,\qquad
-\frac ab=\frac{r_1p_0}{r_0p_1}.
+  G_\beta(i)=\frac{m_i e^{-\beta E_i}}{\sum_j m_j e^{-\beta E_j}}.
 \]
-Thus one may take $a=r_1p_0$ and $b=r_0p_1$. The reference and the preparation determine the parameter ratio; no independently selected mean or temperature enters. For positive inverse temperature the indicated ratio is greater than one, equivalently the preparation puts less mass on the excited level than the reference. No real logarithm is needed to check the ratio.
+The mean is the resulting $\sum_i G_\beta(i)E_i$. There is no mean constraint
+in this derivation. Neither composition nor normalization picks $\beta$,
+$m_i$, or $E_i$. For example, the same rule acts on spaced grades $(0,1,2)$
+and $(0,1,3)$; both are admissible. The integer-grid Lean code uses weights
+$m_i a^{E_i}b^{L-E_i}$ with $a/b=\rho$ and a common upper grade $L$.
+The denominator $b^L$ cancels on normalization.
 
-\begin{center}
-\begin{tikzpicture}[node distance=7mm, x=1cm, y=1cm,
- card/.style={draw=ruleblue!65,rounded corners=2pt,fill=AliceBlue,text width=3.6cm,align=center,inner sep=7pt},
- line/.style={-{Latex[length=2.6mm]},draw=ruleblue,semithick}]
-\node[card] (a) {Reference and\\preparation counts};
-\node[card,right=of a] (b) {Keep the mean\\energy reading};
-\node[card,right=of b] (c) {One normalized Gibbs law\\and one ratio $a/b$};
-\draw[line] (a)--(b);
-\draw[line] (b)--(c);
-\end{tikzpicture}
-\end{center}
+\section{Four finite signatures}
+\paragraph{Zeroth: composition.}
+On a product reference with additive energy, the weight of a pair is the
+product of its weights at the same $\beta$. Summing the weights factors
+the normalizer, so the two independent marginals have that same parameter.
+Conversely, if both systems have a supported pair of distinct grades in common
+units, a joint product law of this form fixes the parameter of each marginal
+to the joint parameter by an odds comparison. A flat spectrum cannot read
+temperature.
 
-\section*{Four consequences of the same law}
-
-\textbf{Zeroth: composition at a common temperature.}
-Take a second two-level system with reference $(s_0,s_1)$ and the same ratio $a/b$. Their independent equilibrium is the product. Multiplying their two sets of counts gives weights proportional to
+\paragraph{First: balance.}
+For a stochastic transition $K$ at a fixed spectrum, with row convention
+$(qK)_j=\sum_i q_iK_{ij}$, the exact change is
 \[
-r_i s_j\,a^{2-i-j}b^{i+j},\qquad i,j\in\{0,1\}.
+  \mathbb E_{qK}E-\mathbb E_q E
+  =\sum_{i,j} q_iK_{ij}(E_j-E_i).
 \]
-That is also the joint Gibbs law for the product reference and the additive energy $i+j$. The common dimensionless parameter is enough for the two operations, equilibrating and composing, to agree.
+Mean conservation for every input is equivalent to
+$\sum_jK_{ij}E_j=E_i$ on each row. In one direction test each point mass; in
+the other substitute the row equalities. This balance can describe exchange
+with the surroundings; the mathematics does not label that exchange heat
+or work. If energies also change, the pointwise change splits as
+$E'_j-E_i=(E_j-E_i)+(E'_j-E_j)$, an accounting identity, with the labels
+depending on the protocol. Row-mean conservation is weaker than conserving
+energy on every move: from the middle of $(0,1,2)$ move to each end with
+probability one half. With two distinct energy levels, conservation on every row forbids
+cross-level moves. Lean checks that balance for every weighted input
+ledger is equivalent to balance on every source row.
 
-\textbf{First: exact energy balance.}
-Let $K_{ij}$ be transition counts with the same row total $k>0$. Start with $q$. Write $q_1'=\sum_i q_iK_{i1}$ for the output count on the excited level. The exact balance is
-\[
-kq_1+q_0K_{01}=q_1'+q_1K_{10}.
-\]
-This is the input energy plus incoming excitation, equal to output energy plus outgoing de-excitation, all on the same count scale. It implies that every preparation conserves energy exactly when both off-diagonal transition counts vanish. If either is nonzero, a preparation entirely at its source level witnesses the failure. This result is about a finite transition, not a differential work-and-heat identity.
+\paragraph{Second: free-energy order.}
+At fixed reference, spectrum and positive temperature, relative free
+energy is a positive multiple of $\KL(q\|G_\beta)$. It is nonincreasing
+for every input under $K$ exactly when $G_\beta K=G_\beta$.
+If $K$ fixes equilibrium this follows from data processing. For the converse
+test $q=G_\beta$: nonincrease from zero and the zero criterion of KL force
+$G_\beta K=G_\beta$. Rank or positivity of a stochastic map alone does not
+make it equilibrium preserving. The Lean proof checks both directions on
+finite rational counts, using the existing exact exponentiated KL carrier.
 
-\textbf{Second: which channels lower free energy?}
-Write $G$ for the determined equilibrium. At fixed positive $\beta$, the free energy above equilibrium is $\beta^{-1}\KL(Q\Vert G)$ in the usual logarithmic notation. The checked statement compares the KL quantities per particle by cross-multiplying integer powers. It says
-\[
-\bigl[\KL(QK\Vert G)\le\KL(Q\Vert G)\ \text{for every }Q\bigr]
-\quad\Longleftrightarrow\quad GK=G.
-\]
-If the channel preserves $G$, apply data processing to the same channel acting on $Q$ and $G$. In the other direction test $Q=G$. The initial cost is zero, and equality at zero forces the output to be the same normalized law. A reset away from equilibrium therefore fails the test.
+\paragraph{Third: cold endpoint.}
+Subtract the lowest supported energy $E_*$ and let $A$ be its level set.
+Then $G_\beta$ tends to the reference conditioned on $A$:
+$G_\infty(i)=m_i/\sum_{j\in A}m_j$ on $A$ and zero elsewhere.
+If $\delta>0$ is the smallest supported excited gap, the excited mass is
+at most $e^{-\beta\delta}\sum_{j\notin A}m_j/\sum_{j\in A}m_j$.
+At each finite $\beta$ all supported states still have positive mass.
+The zero-response endpoint and finite positivity are checked in Lean.
+This is an equilibrium limit, not a theorem about how long a cooling
+process takes. A degenerate ground set can retain nonzero entropy.
 
-\textbf{Third: a ground-state limit with no finite endpoint.}
-Let $(g_0,g_1)$ be the positive equilibrium counts. Double the ground-to-excited odds at each step, keeping the reference fixed, so the counts at step $n$ are $(g_0 2^n,g_1)$. The excited fraction obeys
-\[
-0<\frac{g_1}{g_0 2^n+g_1}\le \frac{g_1}{g_0 2^n}.
-\]
-The kernel also checks the bound with $n$ in place of $2^n$ after cross-multiplication. This makes the limiting claim explicit: for any positive rational tolerance, a sufficiently large finite step puts the excited mass below it. Yet no finite step in this family has zero excited mass. This is the cold limit of the two-level Gibbs family, not an assertion about the time cost of arbitrary cooling protocols.
-
-\section*{Try the smallest example}
-
-Take equal reference counts and a preparation $(3,1)$. The mean is $1/4$, the inverse-temperature ratio is $3$, and the joint equilibrium of two copies has counts $(9,3,3,1)$. The channel with rows $(5,1)$ and $(3,3)$ preserves $(3,1)$ after division by the row total $6$, so it lowers the free-energy gap for any initial law. It is not isolated: both energy-changing transitions are possible. At cooling step $n$ the excited mass is $1/(3\,2^n+1)$.
-
-\section*{What Lean checks}
-
-The capstone \texttt{NativeThermodynamics.preparation\_cascade} links the mean fibre, Gibbs ratio, product weights, isolation criterion, free-energy criterion and cold-limit bound using the same input records. The written logarithmic formulas interpret its exact rational comparisons. This example uses the finite KL accounting and data-processing machinery from \href{https://github.com/emad-ii/tfp/blob/main/manuscript/Intelligent\%20Epistemology.pdf}{\emph{Intelligent Epistemology}}. It does not select an energy observable or a preparation for an arbitrary system.
-
-The distinction from Jaynes's \href{https://doi.org/10.1103/PhysRev.106.620}{1957 maximum-entropy argument} is the role of the example: the mean reading is evaluated on the preparation, and the same resulting law is then tested against four different operations. The two-level case keeps all the tests in exact arithmetic.
-
+\section{Verification boundary}
+The companion Lean file checks the existence and pointwise uniqueness of
+the rational response family, product weights, exact finite energy balance,
+the free-energy equivalence, and the cold endpoint and support. The
+capstone uses the same response in the equilibrium weights and the
+free-energy test. The extension to real marks, the interpretation of
+physical heat and work, and the cold-limit bound are written arguments. No claim is made that every consistent inference has an
+energy coordinate or that the family determines any physical spectrum.
 \end{document}
