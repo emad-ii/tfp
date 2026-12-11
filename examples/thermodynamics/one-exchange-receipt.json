@@ -1,0 +1,24 @@
+{
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "paper_sha256": "a42b0358bc30954e145276af01f45936d6806a0175d2c7a7d8a1651c35b584b6",
+  "sources": {
+    "Edition.IntegerAMGM": "76ce607cad41354cd7f5459b74e64c506f3d3792926abb0dd88d6e310a04a2d9",
+    "Edition.NatArithmetic": "5e9db8eff928b60d6d0371a73c69c4b93225680a35b2d19809cf570b805d7696",
+    "Edition.Optimization": "5538a9cff878314af4f299b69a2223fb17e049fdcc0bba787c3d0c8493d4ed47",
+    "Edition.RationalChain": "94dd24a921b19b993a0399ab1e8c265617632334a1954926784658818f594d62",
+    "Edition.RationalGibbs": "53d99a1db99f4e15b6e036a3cabf699402ee0cd7bf729cec4bb20ae307b8e00b",
+    "OneExchange": "790c499791eb55e67971bcac539a680969169a28983db2314368014b4c392aab",
+    "ThermalFamily": "5f25f2ac844875339af60b198af74f55862e06a1c338f3fb9ca3f5d88df05e7a"
+  },
+  "auditor_sha256": "6880a045ea9bac7366a9abde75b176c633afc8b0c21b127e982a6d896dfd0947",
+  "combined_declarations": 611,
+  "capstone_declarations": 569,
+  "axioms": 0,
+  "quotient_primitive": false,
+  "kernel_image_reload": "passed",
+  "negative_controls": [
+    "control propext: kernel rejects absent constant; alias accepted in isolated admitted copy",
+    "control Classical.choice: kernel rejects absent constant; alias accepted in isolated admitted copy",
+    "control Quot.sound: kernel rejects absent constant; alias accepted in isolated admitted copy"
+  ]
+}

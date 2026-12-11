@@ -24,9 +24,9 @@ Lean checks the **ten results in the paper's verification section and two supple
 
 ## Worked example: thermodynamics
 
-[Read the note](examples/thermodynamics/thermodynamics.pdf) · [See the Lean proof](examples/thermodynamics/ThermalFamily.lean) · [Run the checks](examples/thermodynamics/README.md)
+[One Exchange, Four Laws (illustrated)](examples/thermodynamics/one-exchange-four-laws.pdf) · [General finite-family proof](examples/thermodynamics/thermodynamics.pdf) · [Lean and verification](examples/thermodynamics/README.md)
 
-A common rule for comparing additive energy marks determines the finite Gibbs family without a preparation or a prescribed mean. The law applies across spectra and does not choose a physical spectrum or temperature. Lean checks the finite rational results with zero axiom dependencies.
+Two equal-gap systems sometimes exchange their states. The same rule gives a zero-flow test for equal temperatures, exact energy balance, decreasing free energy, and a precise limit on cooling by warm contacts. The general proof determines the finite Gibbs family without a prescribed mean; it does not select a physical spectrum or temperature. Lean checks the finite and rational-count results with zero axiom dependencies.
 
 ## Citation
 

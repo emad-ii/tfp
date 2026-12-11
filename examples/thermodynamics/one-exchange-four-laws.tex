@@ -1,0 +1,203 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=23mm,top=22mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage{amsmath}
+\usepackage[libertine]{newtxmath}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{192A30}
+\definecolor{jade}{HTML}{14685D}
+\definecolor{rust}{HTML}{AD492F}
+\definecolor{mute}{HTML}{526368}
+\definecolor{line}{HTML}{C9D8D3}
+\definecolor{mist}{HTML}{EDF5F1}
+\definecolor{cream}{HTML}{FBF1E6}
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\linespread{1.08}
+\setlength{\headheight}{16pt}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{.35pt}
+\fancyfoot[L]{\small\sffamily\color{mute} ONE EXCHANGE, FOUR LAWS}
+\fancyfoot[R]{\small\sffamily\color{mute}\thepage\,/\,4}
+\newcommand{\labeltop}[1]{\noindent{\color{jade}\small\sffamily\bfseries #1}\par}
+\newcommand{\parttitle}[1]{{\fontsize{32}{34}\selectfont\bfseries #1\par}\vspace{6pt}}
+\newcommand{\sectiontitle}[1]{\vspace{3pt}{\large\bfseries #1}\par\vspace{-3pt}}
+\newcommand{\captext}[1]{{\small\color{mute}#1\par}}
+\newcommand{\callout}[2]{\par\vspace{3pt}\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\vspace{6pt}\hspace{6pt}\begin{minipage}{\dimexpr\linewidth-12pt}\small\sffamily\textbf{#1}\enspace#2\end{minipage}\vspace{6pt}}}\par}
+\tikzset{figstyle/.style={font=\small\sffamily, x=1cm,y=1cm,>={Stealth[length=2.4mm]}}}
+\newcommand{\Dkl}{D}
+\hypersetup{pdftitle={One exchange, four laws},pdfsubject={An illustrated finite model of thermodynamics}}
+\begin{document}
+\labeltop{01 \hfill A THERMODYNAMIC MODEL}
+{\fontsize{44}{46}\selectfont\bfseries One exchange,\\[-2pt]four laws\par}
+\vspace{6pt}
+{\Large\color{mute}What two energy levels can tell us about temperature.}\par
+\vspace{9pt}
+Why does a warm object give energy to a cooler one, and how can we tell when the exchange is over? Draw two ladders with two rungs each. On either ladder, being on the upper rung costs the same measured energy, \(\varepsilon>0\).
+
+Put the two systems in contact. Toss a coin: on one outcome swap their states, on the other leave them alone. When one system is on the upper rung and the other is below, a swap transfers one unit of energy. When they occupy the same rung, nothing changes. We will use this same rule for all four laws.
+\vspace{6pt}
+
+\begin{center}
+\begin{tikzpicture}[figstyle]
+  \fill[mist,rounded corners=4pt] (0,0) rectangle (15.9,2.65);
+  \node[jade,anchor=west,font=\small\sffamily\bfseries] at (.45,2.29) {BEFORE};
+  \node[jade,anchor=west,font=\small\sffamily\bfseries] at (9.45,2.29) {AFTER A SWAP};
+  \foreach \x/\lab in {1.1/A,4.05/B,10.1/A,13.05/B} {
+    \draw[line width=.9pt,ink] (\x,.79)--++(1.55,0);
+    \draw[line width=.9pt,ink] (\x,1.66)--++(1.55,0);
+    \node[below] at (\x+.775,.55) {\lab};
+  }
+  \fill[rust] (1.875,1.66) circle (.133);
+  \fill[jade] (4.825,.79) circle (.133);
+  \fill[jade] (10.875,.79) circle (.133);
+  \fill[rust] (13.825,1.66) circle (.133);
+  \draw[<->,mute] (3.23,.8)--(3.23,1.65) node[midway,fill=mist,inner sep=2pt] {$\varepsilon$};
+  \draw[->,rust,line width=1.4pt] (6.52,1.4)--(8.87,1.4);
+  \node[rust] at (7.695,.99) {chance \(s\)};
+\end{tikzpicture}
+\end{center}
+\captext{\textbf{Figure 1.} The upper level is one unit above the lower one. A swap moves the unit from A to B. It does not create or destroy it.}
+
+\sectiontitle{From a weight to a probability}
+Give the lower level weight \(1\) and the upper level relative weight \(r\), with \(0<r<1\). Equivalent independent increments use the same multiplier. In symbols, \(w(0)=1\), \(w(1)=r\) and \(w(n+m)=w(n)w(m)\), so \(w(n)=r^n\). On a single ladder there are only two weights to normalise:
+\[
+  g(r)=\Pr(\text{upper level at equilibrium})=\frac{r}{1+r},
+  \qquad r=e^{-\beta\varepsilon},\quad \beta=\frac{1}{k_{\mathrm B}T}.
+\]
+The probability \(g\) and the mean energy \(\varepsilon g\) follow by normalising the weights. We did not prescribe a mean energy. The warmer the system, the less the energy cost suppresses the upper state.
+\callout{The two inputs.}{Inference tells us how weights combine. The physical model tells us what can exchange and which energy it conserves.}
+
+\newpage
+\labeltop{02 \hfill EQUILIBRIUM AND ENERGY}
+\parttitle{When does energy stop moving?}
+Let \(q\) be A's chance of being excited and \(p\) be B's. Flip an independent coin: with probability \(s\) swap, otherwise leave the states alone. The probabilities after contact are
+\begin{equation}
+  q'=(1-s)q+sp,\qquad p'=(1-s)p+sq,\qquad 0<s\leq 1.
+  \label{eq:swap}
+\end{equation}
+Read the difference \(q'-q\) to see which way energy flows. Read the sum \(q'+p'\) to see what is conserved.
+
+\sectiontitle{Zeroth law \quad Equality of temperature}
+Suppose both systems start at their own equilibrium. The mean energy flowing into A is
+\[
+  Q_A=\varepsilon(q'-q)=\varepsilon s\,[g(r_B)-g(r_A)].
+\]
+A hotter system has larger \(r\) and larger \(g\) for the common gap, so energy flows on average from hotter to cooler. The flow vanishes exactly when \(q=p\). For the same measured gap this is exactly equality of temperature. If A and B agree and B and C agree, A and C agree.
+
+\begin{center}
+\begin{tikzpicture}[figstyle]
+  \fill[mist,rounded corners=4pt] (0,0) rectangle (15.9,3.25);
+  \node[jade,font=\small\sffamily\bfseries] at (3.6,2.9) {BEFORE CONTACT};
+  \node[jade,font=\small\sffamily\bfseries] at (12.3,2.9) {AFTER CONTACT};
+  \foreach \x/\v/\lab/\barval/\co in {1.85/.166667/A/{1/6}/jade,4.05/.333333/B/{1/3}/rust,10.55/.25/A/{1/4}/jade,12.75/.25/B/{1/4}/rust} {
+    \fill[white] (\x,.71) rectangle ++(1.35,1.72);
+    \fill[\co] (\x,.71) rectangle ++(1.35,{3.44*\v});
+    \draw[line] (\x,.71) rectangle ++(1.35,1.72);
+    \node[ink,anchor=south,inner sep=2pt] at (\x+.675,{.71+3.44*\v}) {\(\barval\)};
+    \node[below] at (\x+.675,.57) {\lab};
+  }
+  \draw[->,rust,line width=1.25pt] (6.65,1.75)--(9.25,1.75);
+  \node at (7.95,1.3) {\(s=1/2\)};
+\end{tikzpicture}
+\end{center}
+\captext{\textbf{Figure 2.} Bar heights show excitation probabilities. A gains \(1/12\), B loses \(1/12\). The expected total number of excitations remains \(1/2\).}
+
+\sectiontitle{First law \quad Energy has a ledger}
+Every realised swap preserves the total energy, so \(q'+p'=q+p\), and \(Q_A=-Q_B\). The conservation is stronger than a statement about averages: it holds on every run. If instead an external control moves the upper level, A's mean energy is \(U=\varepsilon q\), and
+\[
+  dU=\underbrace{\varepsilon\,dq}_{\delta Q}+
+       \underbrace{q\,d\varepsilon}_{\delta W}.
+\]
+Here heat is the contribution from changing the population by contact at fixed levels; work is the contribution from moving the levels at fixed population. The signs are for heat and work entering A.
+
+\newpage
+\labeltop{03 \hfill IRREVERSIBILITY}
+\parttitle{What can only go down?}
+The first law counted energy in both systems. For the second law, watch A alone and let B be a fresh sample of a bath at fixed temperature. The bath cell is replaced before the next contact. Now \(p=g\) in \eqref{eq:swap}, and A's probability moves towards \(g\).
+
+\sectiontitle{Second law \quad Free energy cannot increase}
+For a two-state probability \(q\), define the entropy \(S(q)=-k_{\mathrm B}[q\log q+(1-q)\log(1-q)]\) and the free energy \(F_T(q)=\varepsilon q-TS(q)\). Write \(D(q\|g)\) for the relative entropy between the two Bernoulli distributions:
+\[
+ D(q\|g)=q\log\frac{q}{g}+(1-q)\log\frac{1-q}{1-g}.
+\]
+Substituting \(\log[g/(1-g)]=-\beta\varepsilon\) gives the identity
+\begin{equation}
+  F_T(q)-F_T(g)= k_{\mathrm B}T\,D(q\|g).
+  \label{eq:kl}
+\end{equation}
+To see why the gap shrinks, imagine writing down the coin result. On the no-swap branch the gap is still \(D(q\|g)\). On the swap branch both comparisons end at \(g\), so it is zero. The same coin probabilities appear in both records. Forgetting the coin cannot make the distributions more distinguishable:
+\[
+             D(q'\|g)\ \leq\ (1-s)D(q\|g).
+\]
+This is the one inference theorem used in the dissipation proof, data processing from \href{https://epistemology.ii.inc/}{Intelligent Epistemology}. With \eqref{eq:kl} it proves \(F_T(q')\le F_T(q)\), strictly when the contact is active and \(q\ne g\).
+
+\begin{center}
+\begin{tikzpicture}[figstyle]
+  \fill[mist,rounded corners=4pt] (0,0) rectangle (15.9,2.5);
+  \node[anchor=west] at (.45,1.25) {Compare \(q\) with \(g\)};
+  \draw[->,jade,line width=1pt] (3.58,1.25)--(4.65,1.8);
+  \draw[->,rust,line width=1pt] (3.58,1.25)--(4.65,.69);
+  \node[anchor=west] at (4.72,1.81) {keep A: \(D(q\|g)\)};
+  \node[anchor=west] at (4.72,.69) {swap A: \(0\)};
+  \draw[->,jade,line width=1pt] (8.48,1.79)--(10,1.29);
+  \draw[->,rust,line width=1pt] (8.48,.7)--(10,1.21);
+  \node[anchor=west] at (10.18,1.52) {Forget which branch};
+  \node[anchor=west,jade] at (10.18,1.02) {gap at most \((1-s)D(q\|g)\)};
+\end{tikzpicture}
+\end{center}
+\captext{\textbf{Figure 3.} The branch label is extra information. Its two branches have weights \(1-s\) and \(s\). Discarding it can only reduce relative entropy.}
+
+\callout{Which entropy?}{A's entropy can fall as it cools. With fixed levels the result is \(\Delta S_A-Q_A/T\geq 0\). The bath term matters.}
+
+\newpage
+\labeltop{04 \hfill THE COLD LIMIT}
+\parttitle{How close is absolute zero?}
+\sectiontitle{Third law \quad A limit need not be a reachable state}
+Lower the bath temperature. The upper-level population obeys
+\[
+   g(T)=\frac{1}{1+e^{\varepsilon/(k_{\mathrm B}T)}}
+   \ \leq\ e^{-\varepsilon/(k_{\mathrm B}T)}
+   \ \longrightarrow\ 0
+   \qquad (T\downarrow0).
+\]
+The unique ground state is the limit, and its entropy is zero. Yet for every warm bath, \(g>0\). Equation \eqref{eq:swap} then keeps \(q'>0\) whenever \(q>0\), even at \(s=1\). No finite sequence of these warm contacts reaches the ground state exactly. That proves unattainability for the stated operation, without asserting a universal bound on cooling time.
+\begin{center}
+\begin{tikzpicture}[figstyle]
+  \fill[mist,rounded corners=4pt] (0,0) rectangle (15.9,3.67);
+  \begin{scope}[shift={(1.15,.75)},x=4.4cm,y=5.25cm]
+    \foreach \yt in {.2,.4} {\draw[line] (0,\yt)--(1.67,\yt);}
+    \draw[->,mute] (0,0)--(1.74,0);
+    \draw[->,mute] (0,0)--(0,.49);
+    \foreach \x/\s in {0/0,.5/0.5,1/1,1.5/1.5} {
+      \draw[mute] (\x,0)--++(0,-.012) node[below] {\s};
+    }
+    \foreach \y/\s in {.2/0.2,.4/0.4} {\node[left] at (0,\y) {\s};}
+    \draw[jade,line width=1.65pt,domain=.035:1.67,samples=95,smooth] plot(\x,{exp(-1/\x)/(1+exp(-1/\x))});
+    \fill[rust] (0,0) circle[radius=1.7pt];
+  \end{scope}
+  \node[anchor=west] at (.42,3.43) {Excited-state probability};
+  \node[anchor=west,jade] at (9.38,2.43) {\textbf{Positive at every warm temperature}};
+  \node[anchor=west] at (9.38,1.74) {Zero is the limit at the origin.};
+  \node[anchor=west] at (9.38,.69) {Temperature in gap units: \(k_{\mathrm B}T/\varepsilon\)};
+\end{tikzpicture}
+\end{center}
+\captext{\textbf{Figure 4.} The curve flattens exponentially close to zero. Its small positive values should not be mistaken for zero.}
+
+\sectiontitle{What was determined?}
+Independent comparisons multiply; normalisation turns weights into probabilities; relative entropy contracts when information is discarded. That is the inference part. The model supplies the measured energy gap, equal reference weights and a contact that exchanges the same energy unit. To extend the cascade to a real material, find its conserved energy and show that the same energy orders the equilibrium odds. Calling a likelihood ratio energy would skip that step.
+
+The same calculation scales to finitely many energies \(E_i\): with positive reference weights \(m_i\), the probabilities are \(G_i=m_i e^{-\beta E_i}/Z\). A contact that preserves \(G\) contracts \(D(\cdot\|G)\); in the cold limit \(G\) becomes the reference distribution conditioned on the lowest-energy states.
+
+\vspace{4pt}
+{\footnotesize\color{mute}
+\textbf{Verification.} The discrete exchange, rational contraction and finite warm contacts have a \href{https://github.com/emad-ii/tfp/tree/main/examples/thermodynamics}{zero-axiom Lean companion}. The real limit and heat/work interpretation are written here.\par
+\textbf{Related work.} \href{https://doi.org/10.1103/PhysRevLett.88.097905}{Scarani et al., \emph{Phys.\ Rev.\ Lett.} 88, 097905 (2002)} treats partial-swap thermalisation. \href{https://doi.org/10.1038/ncomms14538}{Masanes and Oppenheim, \emph{Nat.\ Commun.} 8, 14538 (2017)} treats the broader unattainability question.\par}
+\end{document}
