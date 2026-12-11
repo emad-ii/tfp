@@ -40,7 +40,7 @@ sampling protocol is the finite product of the recovered channel row,
 not a consequence about any unspecified future sequence. -/
 theorem cascade_ends_in_finite_learning (truth : X)
     (positive : 0 < (markedLaw C O P R rows F D A cell cover c b z onMark).mass truth)
-    (separated : ∀ j ∈ (markedLaw C O P R rows F D A cell cover c b z onMark).support, j ≠ truth →
+    (separated : ∀ j ∈ SupportAudit.activeSupport (markedLaw C O P R rows F D A cell cover c b z onMark), j ≠ truth →
       ∃ a ∈ (observedChannel R rows A cell c).support,
         (observedChannel R rows A cell c).weight truth a ≠
         (observedChannel R rows A cell c).weight j a)
@@ -56,7 +56,7 @@ theorem cascade_ends_in_finite_learning (truth : X)
     let probe := fun j a => Sharp.discountedProbe ell (k.weight truth a) (k.weight j a)
     (∀ q : X×Y → Nat, exactAt R A cell (R.after c z.val z.property) q ↔
       SignalSlice.posteriorCells p k b live q) ∧
-    ∃ rivals, reached.support.Perm (truth :: rivals) ∧
+    ∃ rivals, (SupportAudit.activeSupport reached).Perm (truth :: rivals) ∧
     (∀ history,
       sum (fun j => reached.mass j * likelihood (scaled j) history) reached.support =
         reached.mass truth * likelihood (scaled truth) history +
