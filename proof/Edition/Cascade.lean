@@ -58,16 +58,24 @@ theorem subevent_bounds {X : Type u} (B : EventReadout X) (all e : List X) (test
     reconstruct B all space]
   exact ⟨mass_sublist B.atom cut,mass_sublist B.atom sub⟩
 
-/-- Current-coordinate conditional product with an actual non-null conditioning
-event. The denominator of the conditional uses the same unnormalized mass as the
-numerator of the event. The equations also preserve the marginal normalization. -/
+/-- Current-coordinate conditional product on distinct cells for an actual
+non-null conditioning subevent. The denominator of the conditional uses the same
+unnormalized mass as the numerator of the event, all three ratios lie in the unit
+interval, and the equations preserve the marginal normalization. -/
 theorem conditional_product {X : Type u} (B : EventReadout X) (all e : List X)
-    (test : X → Bool) (space : 0 < B.read all) (positive : 0 < B.read e) :
+    (test : X → Bool) (nodup : all.Nodup) (sub : e.Sublist all)
+    (positive : 0 < B.read e) :
     let joint : Ratio := ⟨B.read (e.filter test),B.read all⟩
     let event : Ratio := ⟨B.read e,B.read all⟩
     let conditional : Ratio := ⟨B.read (e.filter test),B.read e⟩
-    joint.finite ∧ event.finite ∧ conditional.finite ∧ joint.equalValue (event.times conditional) := by
-  refine ⟨space,space,positive,?_⟩
+    joint.finite ∧ event.finite ∧ conditional.finite ∧
+    joint.numerator ≤ joint.denominator ∧
+    event.numerator ≤ event.denominator ∧
+    conditional.numerator ≤ conditional.denominator ∧
+    joint.equalValue (event.times conditional) := by
+  have ⟨hcut, he⟩ := subevent_bounds B all e test nodup sub
+  have space : 0 < B.read all := Nat.lt_of_lt_of_le positive he
+  refine ⟨space, space, positive, Nat.le_trans hcut he, he, hcut, ?_⟩
   change B.read (e.filter test)*(B.read all*B.read e) =
     (B.read e*B.read (e.filter test))*B.read all
   rw [← Edition.Arithmetic.mul_assoc,Nat.mul_comm _ (B.read e), Edition.Arithmetic.mul_assoc]
@@ -86,15 +94,18 @@ theorem readout_cost {X : Type u} (B : EventReadout X) (xs : List X) (h : xs.Nod
     cost_finite_iff xs q B.atom positive⟩
 
 /-- The integer reading of any equal-part subdivision calibrates *this*
-event, at the total obtained from its atom readout. -/
+subevent, at the positive total obtained from its atom readout. -/
 theorem calibrated_event {X : Type u} (B : EventReadout X) (xs e : List X)
-    (hs : xs.Nodup) (he : e.Nodup) (d n : Nat) (m : Nat → Nat)
+    (hs : xs.Nodup) (sub : e.Sublist xs) (pos : 0 < B.read xs) (d n : Nat) (m : Nat → Nat)
     (bottom : m 0 = 0) (step : ∀ j, j < d+1 → m (j+1) = m j + m 1)
     (top : m (d+1) = B.read xs) (atEvent : m n = B.read e) (valid : n ≤ d+1) :
+    0 < sumMass xs B.atom ∧ sumMass e B.atom ≤ sumMass xs B.atom ∧
     sumMass e B.atom * (d+1) = sumMass xs B.atom * n := by
+  have he : e.Nodup := List.Nodup.sublist sub hs
+  have hxs := reconstruct B xs hs
   have h := Probability.finiteRowProportion d m bottom step n valid
-  rw [atEvent, top, reconstruct B xs hs, reconstruct B e he] at h
-  exact h
+  rw [atEvent, top, hxs, reconstruct B e he] at h
+  exact ⟨hxs ▸ pos, mass_sublist B.atom sub, h⟩
 
 private theorem sum_agrees (f : Entropy.Cell → Nat) (xs : List Entropy.Cell) :
     sumMass xs f = Entropy.total f xs := by
