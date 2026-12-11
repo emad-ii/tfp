@@ -1,5 +1,3 @@
-import Foundation.MUOperations
-
 /-! An axiom-free interface for the two headline report results in §3.
 Answer data are related, not chosen from propositional existence. -/
 namespace Foundation.RelationalMethod
